@@ -614,6 +614,110 @@ h3 {
   margin: 0;
 }
 
+/* ---------- footer sign-off ---------- */
+.signoff {
+  background: var(--ink);
+  border-top: 1px solid var(--ink-soft);
+  background-image: linear-gradient(var(--ink-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ink-soft) 1px, transparent 1px);
+  background-size: 2.75rem 2.75rem;
+  background-position: center;
+  background-blend-mode: overlay;
+  opacity: 1;
+}
+
+.signoff__inner {
+  padding-block: clamp(2.5rem, 6vw, 4rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.signoff__title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  color: var(--paper);
+}
+
+.signoff__note {
+  margin: 0.6rem 0 0;
+  color: var(--rule);
+  font-size: 0.9375rem;
+}
+
+.signoff__contacts {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 1px solid var(--ink-soft);
+  width: fit-content;
+}
+
+.chip {
+  padding: 0.85rem 1.1rem;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  color: var(--paper);
+  text-decoration: none;
+  border-right: 1px solid var(--ink-soft);
+  transition: background 0.18s ease;
+}
+
+.chip:last-child {
+  border-right: 0;
+}
+
+.chip:hover,
+.chip:focus-visible {
+  background: var(--ink-soft);
+}
+
+.signoff__cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.1rem;
+}
+
+.signoff__label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-decoration: none;
+}
+
+.signoff__label:hover,
+.signoff__label:focus-visible {
+  color: var(--rule);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--paper);
+  text-decoration: none;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.pill:hover,
+.pill:focus-visible {
+  background: var(--paper);
+  color: var(--ink);
+}
+
 /* ---------- a11y + responsive ---------- */
 :focus-visible {
   outline: 2px solid var(--oxide);
