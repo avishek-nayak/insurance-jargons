@@ -1,0 +1,27 @@
+---
+interface Props {
+  term: string;
+  category: string;
+  definition: string;
+  example?: string;
+  seeAlso?: string[];
+  showLetter: boolean;
+}
+const { term, category, definition, example, seeAlso, showLetter } = Astro.props;
+---
+
+<article class="dfn" id={term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>
+  <span class="dfn__letter" aria-hidden="true">{showLetter ? term.charAt(0).toUpperCase() : ''}</span>
+  <div>
+    <h3 class="dfn__term">{term}</h3><span class="dfn__cat">{category}</span>
+    <p class="dfn__def">{definition}</p>
+    {example && <p class="dfn__example">{example}</p>}
+    {
+      seeAlso && seeAlso.length > 0 && (
+        <p class="dfn__see">
+          See also — {seeAlso.map((s, i) => (<><span>{s}</span>{i < seeAlso.length - 1 ? ', ' : ''}</>))}
+        </p>
+      )
+    }
+  </div>
+</article>

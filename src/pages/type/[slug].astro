@@ -1,0 +1,88 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Definition from '../../components/Definition.astro';
+import Checklist from '../../components/Checklist.astro';
+import RedFlags from '../../components/RedFlags.astro';
+
+export async function getStaticPaths() {
+  const types = (await getCollection('types')).sort((a, b) => a.data.order - b.data.order);
+
+  return types.map((entry, i) => ({
+    params: { slug: entry.data.slug },
+    props: {
+      entry,
+      others: [...types.slice(i + 1), ...types.slice(0, i)].slice(0, 3).map((o) => o.data),
+    },
+  }));
+}
+
+const { entry, others } = Astro.props;
+const { title, tagline, intro, jargon, questions, redFlags } = entry.data;
+
+// alphabetise so it reads as a real dictionary, and only show a letter when it changes
+const sorted = [...jargon].sort((a, b) => a.term.localeCompare(b.term));
+let previousLetter = '';
+const withLetters = sorted.map((j) => {
+  const letter = j.term.charAt(0).toUpperCase();
+  const showLetter = letter !== previousLetter;
+  previousLetter = letter;
+  return { ...j, showLetter };
+});
+---
+
+<Base title={`${title} — The Policy Dictionary`} description={tagline}>
+  <section class="entry-head shell">
+    <a class="back" href={import.meta.env.BASE_URL}>← All policy types</a>
+    <p class="eyebrow">Vocabulary</p>
+    <h1 class="entry-head__title">{title}</h1>
+    <p class="entry-head__tagline">{tagline}</p>
+    <p class="entry-head__intro">{intro}</p>
+  </section>
+
+  <section class="section shell">
+    <div class="section__head">
+      <p class="eyebrow">A–Z</p>
+      <h2 class="section__title">Words in this policy</h2>
+      <span class="section__count">{withLetters.length} entries</span>
+    </div>
+    <div class="entries">
+      {withLetters.map((j) => <Definition {...j} />)}
+    </div>
+  </section>
+
+  <section class="section shell">
+    <div class="section__head">
+      <p class="eyebrow">Before you pay</p>
+      <h2 class="section__title">Ask the seller these</h2>
+      <span class="section__count">{questions.length} questions</span>
+    </div>
+    <p class="section__note">
+      Placeholder note. Ask for each answer in writing. A seller who cannot answer in writing has
+      told you something already.
+    </p>
+    <Checklist questions={questions} />
+  </section>
+
+  <section class="section shell">
+    <div class="section__head">
+      <p class="eyebrow">Stop signals</p>
+      <h2 class="section__title">Do not buy if any of these appear</h2>
+      <span class="section__count">{redFlags.length} flags</span>
+    </div>
+    <RedFlags flags={redFlags} />
+  </section>
+
+  <nav class="shell" aria-label="Other policy types">
+    <div class="next">
+      {
+        others.map((o) => (
+          <a class="next__item" href={`${import.meta.env.BASE_URL}type/${o.slug}/`}>
+            <span class="next__label">Next</span>
+            <span class="next__title">{o.title}</span>
+          </a>
+        ))
+      }
+    </div>
+  </nav>
+</Base>

@@ -1,0 +1,37 @@
+{
+  "heading": "Official resources",
+  "note": "Placeholder note. These links point to the insurance regulator and its consumer-facing services. Verify any agent, policy or complaint through these before acting on what a seller tells you.",
+  "resources": [
+    {
+      "label": "IRDAI — Official website",
+      "description": "Placeholder description of the regulator's main site and what a policyholder can find there.",
+      "url": "https://irdai.gov.in"
+    },
+    {
+      "label": "Bima Bharosa — Complaint portal",
+      "description": "Placeholder description of the online grievance system for registering a complaint against an insurer.",
+      "url": "https://bimabharosa.irdai.gov.in"
+    },
+    {
+      "label": "Insurance Ombudsman",
+      "description": "Placeholder description of the free escalation route available after an insurer's internal process is exhausted.",
+      "url": "https://cioins.co.in"
+    },
+    {
+      "label": "Registered insurers list",
+      "description": "Placeholder description of the register used to confirm that a company is licensed to sell insurance.",
+      "url": "https://irdai.gov.in"
+    },
+    {
+      "label": "Agent and intermediary verification",
+      "description": "Placeholder description of how to confirm that the person selling a policy is licensed to do so.",
+      "url": "https://irdai.gov.in"
+    },
+    {
+      "label": "Policyholder handbooks",
+      "description": "Placeholder description of the plain-language guides published for each category of insurance.",
+      "url": "https://policyholder.gov.in"
+    }
+  ],
+  "disclaimer": "Placeholder disclaimer. This site defines vocabulary only. It does not recommend, rank, sell or compare any policy, insurer or product, and it is not financial advice."
+}

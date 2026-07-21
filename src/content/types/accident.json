@@ -1,0 +1,118 @@
+{
+  "title": "Personal Accident",
+  "slug": "accident",
+  "order": 3,
+  "tagline": "Income cover when a body stops working.",
+  "intro": "Placeholder intro copy. This paragraph explains, in the plainest possible language, what this category of policy actually does — not whether you should buy one. Editors replace this text in the CMS.",
+  "termCountLabel": "11 terms",
+  "jargon": [
+    {
+      "term": "Accidental Death Benefit",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. The amount paid when death results from a covered accident, as distinct from death by illness or natural causes.",
+      "seeAlso": ["Capital Sum Insured"]
+    },
+    {
+      "term": "Capital Sum Insured",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. The headline figure against which every other benefit in the contract is calculated as a percentage."
+    },
+    {
+      "term": "Permanent Total Disablement",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. A defined category of permanent loss that triggers the full benefit. The definition in the contract governs, not medical opinion alone.",
+      "seeAlso": ["Permanent Partial Disablement"]
+    },
+    {
+      "term": "Permanent Partial Disablement",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. A defined category of permanent loss that triggers a listed percentage of the capital sum insured.",
+      "example": "Placeholder example. Contracts usually carry a table assigning a fixed percentage to each listed loss."
+    },
+    {
+      "term": "Temporary Total Disablement",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. A weekly benefit paid while the insured is medically unable to work, usually capped by both amount and number of weeks."
+    },
+    {
+      "term": "Hazardous Activity",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A named category of activity that the contract treats differently, often excluding it or pricing it separately. Definitions vary sharply between insurers.",
+      "example": "Placeholder example. Whether an activity counts as recreational or competitive can change the outcome entirely.",
+      "seeAlso": ["Exclusion", "Occupation Class"]
+    },
+    {
+      "term": "Occupation Class",
+      "category": "noun · eligibility",
+      "definition": "Dummy definition text. A risk grouping assigned by the insurer based on stated work, which affects both price and eligibility."
+    },
+    {
+      "term": "Exclusion",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A circumstance listed in the contract under which no payout is made."
+    },
+    {
+      "term": "Weekly Benefit",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. A recurring amount paid during a qualifying period of disablement, subject to a stated maximum duration."
+    },
+    {
+      "term": "Carriage of Remains",
+      "category": "noun · add-on",
+      "definition": "Dummy definition text. A small listed benefit covering transport costs, typically expressed as a fixed cap or a percentage."
+    },
+    {
+      "term": "Cumulative Bonus",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. An increase in the capital sum insured granted for each claim-free period, up to a stated ceiling."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Placeholder question one — how does this contract define a hazardous activity?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question two — which occupation class has been applied, and why?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question three — what percentage table governs partial disablement?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question four — how long can a weekly benefit run?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question five — what proof of the accident is required at claim time?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question six — is the cover worldwide or territory-limited?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    }
+  ],
+  "redFlags": [
+    {
+      "flag": "Placeholder red flag one — the hazardous activity list is described as 'not applicable to you'.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag two — an occupation is entered differently from the actual one.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag three — the disablement percentage table is not shared.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag four — 'all accidents are covered' is stated without qualification.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag five — the territory clause is left unexplained.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    }
+  ]
+}

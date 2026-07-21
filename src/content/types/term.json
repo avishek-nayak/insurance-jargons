@@ -1,0 +1,124 @@
+{
+  "title": "Term Insurance",
+  "slug": "term",
+  "order": 1,
+  "tagline": "Money for the people you leave behind.",
+  "intro": "Placeholder intro copy. This paragraph explains, in the plainest possible language, what this category of policy actually does — not whether you should buy one. Editors replace this text in the CMS.",
+  "termCountLabel": "12 terms",
+  "jargon": [
+    {
+      "term": "Sum Assured",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. The fixed amount written into the contract that the insurer pays out when the covered event occurs. It does not change with market movement.",
+      "example": "Placeholder example. A policy with a sum assured of ₹1 crore pays exactly ₹1 crore, regardless of how many premiums were paid before the claim.",
+      "seeAlso": ["Rider", "Maturity Benefit"]
+    },
+    {
+      "term": "Premium",
+      "category": "noun · cost",
+      "definition": "Dummy definition text. The amount paid to the insurer at a fixed interval to keep the contract active. Missing it can suspend the contract.",
+      "seeAlso": ["Grace Period", "Lapse"]
+    },
+    {
+      "term": "Grace Period",
+      "category": "noun · timing",
+      "definition": "Dummy definition text. A defined window after a missed premium during which the contract remains in force and payment is still accepted without penalty."
+    },
+    {
+      "term": "Lapse",
+      "category": "verb · status",
+      "definition": "Dummy definition text. The state a contract enters when premiums stop and the grace period expires. Cover ends, though revival may be possible for a limited time.",
+      "seeAlso": ["Revival"]
+    },
+    {
+      "term": "Revival",
+      "category": "noun · process",
+      "definition": "Dummy definition text. The process of restarting a lapsed contract, usually by paying arrears with interest and submitting fresh declarations."
+    },
+    {
+      "term": "Free-Look Period",
+      "category": "noun · timing",
+      "definition": "Dummy definition text. A window immediately after receiving documents in which the contract can be returned for a refund, minus specified deductions."
+    },
+    {
+      "term": "Nominee",
+      "category": "noun · people",
+      "definition": "Dummy definition text. The person named in the contract to receive the payout. Naming someone is not the same as legally assigning ownership of the money.",
+      "example": "Placeholder example. A nominee receives the payout but may hold it on behalf of legal heirs, depending on the relationship declared."
+    },
+    {
+      "term": "Rider",
+      "category": "noun · add-on",
+      "definition": "Dummy definition text. An optional attachment that adds a specific extra benefit to the base contract for an additional premium."
+    },
+    {
+      "term": "Waiting Period",
+      "category": "noun · timing",
+      "definition": "Dummy definition text. A defined stretch of time from the start date during which certain causes of claim are not payable."
+    },
+    {
+      "term": "Exclusion",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A circumstance listed in the contract under which no payout is made. Exclusions are the shortest and most consequential section of any document.",
+      "seeAlso": ["Sum Assured"]
+    },
+    {
+      "term": "Underwriting",
+      "category": "noun · process",
+      "definition": "Dummy definition text. The insurer's assessment of an applicant before issuing a contract, which determines whether cover is offered and at what price."
+    },
+    {
+      "term": "Claim Settlement Ratio",
+      "category": "noun · metric",
+      "definition": "Dummy definition text. A published figure describing the proportion of claims an insurer paid in a period. It describes volume, not the size or difficulty of those claims."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Placeholder question one — what exactly is excluded, in writing?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question two — how long is the waiting period for each cause?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question three — what happens if a premium is missed?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question four — can the premium amount change later?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question five — what documents must a nominee produce?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question six — which declarations affect a future claim?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    }
+  ],
+  "redFlags": [
+    {
+      "flag": "Placeholder red flag one — the exclusions list is not shown before payment.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag two — the seller fills the form on the buyer's behalf.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag three — a benefit is promised verbally but absent from the document.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag four — pressure to sign before the free-look terms are explained.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag five — the quoted premium differs from the printed premium.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    }
+  ]
+}

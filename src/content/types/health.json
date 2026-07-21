@@ -1,0 +1,137 @@
+{
+  "title": "Health Insurance",
+  "slug": "health",
+  "order": 2,
+  "tagline": "Paying hospital bills you did not plan for.",
+  "intro": "Placeholder intro copy. This paragraph explains, in the plainest possible language, what this category of policy actually does — not whether you should buy one. Editors replace this text in the CMS.",
+  "termCountLabel": "13 terms",
+  "jargon": [
+    {
+      "term": "Cashless Settlement",
+      "category": "noun · process",
+      "definition": "Dummy definition text. An arrangement where the insurer pays the hospital directly, so the patient does not front the money and claim it back later.",
+      "example": "Placeholder example. Available only at hospitals inside the insurer's listed network on the date of admission.",
+      "seeAlso": ["Network Hospital", "Reimbursement"]
+    },
+    {
+      "term": "Network Hospital",
+      "category": "noun · access",
+      "definition": "Dummy definition text. A hospital that has an active agreement with the insurer. Lists change without notice, so status is checked at admission, not at purchase.",
+      "seeAlso": ["Cashless Settlement"]
+    },
+    {
+      "term": "Reimbursement",
+      "category": "noun · process",
+      "definition": "Dummy definition text. The route where the patient pays the hospital first and submits documents afterwards to recover an eligible amount."
+    },
+    {
+      "term": "Room Rent Cap",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A ceiling on the daily room charge the insurer will accept. Exceeding it can proportionally reduce every other line on the bill, not just the room line.",
+      "example": "Placeholder example. This is one of the most common reasons a bill is only partly paid.",
+      "seeAlso": ["Proportionate Deduction"]
+    },
+    {
+      "term": "Proportionate Deduction",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A reduction applied across the whole bill when the room chosen costs more than the contract allows."
+    },
+    {
+      "term": "Co-payment",
+      "category": "noun · cost",
+      "definition": "Dummy definition text. A fixed share of every approved claim that the policyholder pays from their own pocket."
+    },
+    {
+      "term": "Deductible",
+      "category": "noun · cost",
+      "definition": "Dummy definition text. An amount that must be crossed before the insurer's obligation begins at all."
+    },
+    {
+      "term": "Sub-limit",
+      "category": "noun · limits",
+      "definition": "Dummy definition text. A cap on a specific treatment or category, sitting inside the larger sum insured."
+    },
+    {
+      "term": "Pre-existing Disease",
+      "category": "noun · eligibility",
+      "definition": "Dummy definition text. A condition present before the contract began, as defined by the contract's own wording rather than everyday usage.",
+      "seeAlso": ["Waiting Period"]
+    },
+    {
+      "term": "Waiting Period",
+      "category": "noun · timing",
+      "definition": "Dummy definition text. A stretch of time from the start date during which specified conditions or treatments are not payable."
+    },
+    {
+      "term": "Day-care Procedure",
+      "category": "noun · treatment",
+      "definition": "Dummy definition text. A listed treatment that is covered even though it does not require a full overnight admission."
+    },
+    {
+      "term": "Restoration Benefit",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. A feature that refills the sum insured after it has been exhausted, subject to conditions written into the contract."
+    },
+    {
+      "term": "No Claim Bonus",
+      "category": "noun · payout",
+      "definition": "Dummy definition text. An increase in cover, or a reduction in cost, granted for a period passed without a claim."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Placeholder question one — is there a room rent cap, and what happens if it is crossed?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question two — which conditions carry a waiting period, and how long?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question three — is there a co-payment on every claim?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question four — which nearby hospitals are in the network today?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question five — are there sub-limits on specific treatments?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question six — what is excluded permanently, not just temporarily?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    },
+    {
+      "question": "Placeholder question seven — how are pre-existing conditions defined here?",
+      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+    }
+  ],
+  "redFlags": [
+    {
+      "flag": "Placeholder red flag one — a declared medical history is left off the form.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag two — sub-limits are described as 'standard, nothing to worry about'.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag three — the network hospital list cannot be produced in writing.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag four — cashless is promised as guaranteed at any hospital.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag five — the waiting period is stated verbally but not shown in the wording.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    },
+    {
+      "flag": "Placeholder red flag six — a medical test is skipped 'to save time'.",
+      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+---
+import { getEntry } from 'astro:content';
+
+const entry = await getEntry('global', 'irdai');
+const { heading, note, resources, disclaimer } = entry.data;
+const year = new Date().getFullYear();
+---
+
+<footer class="foot">
+  <div class="shell">
+    <p class="eyebrow" style="color: var(--ink-faint);">Regulator</p>
+    <h2 class="foot__title">{heading}</h2>
+    <p class="foot__note">{note}</p>
+
+    <div class="foot__grid">
+      {
+        resources.map((r) => (
+          <a class="res" href={r.url} target="_blank" rel="noopener noreferrer">
+            <span class="res__label">{r.label}</span>
+            <p class="res__desc">{r.description}</p>
+          </a>
+        ))
+      }
+    </div>
+
+    <hr class="foot__rule" />
+    <p class="foot__disclaimer">{disclaimer} © {year} — All content on this build is placeholder text.</p>
+  </div>
+</footer>

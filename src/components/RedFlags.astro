@@ -1,0 +1,21 @@
+---
+interface Props {
+  flags: { flag: string; detail: string }[];
+}
+const { flags } = Astro.props;
+---
+
+<p class="flags-banner">Any single item here is enough to stop. Not a scorecard.</p>
+<ul class="flags">
+  {
+    flags.map((f) => (
+      <li class="flag">
+        <span class="flag__mark" aria-hidden="true">✕</span>
+        <div>
+          <p class="flag__text">{f.flag}</p>
+          <p class="flag__detail">{f.detail}</p>
+        </div>
+      </li>
+    ))
+  }
+</ul>
