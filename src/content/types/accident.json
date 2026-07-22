@@ -38,7 +38,6 @@
       "term": "Hazardous Activity",
       "category": "noun · limits",
       "definition": "Dummy definition text. A named category of activity that the contract treats differently, often excluding it or pricing it separately. Definitions vary sharply between insurers.",
-      "example": "Placeholder example. Whether an activity counts as recreational or competitive can change the outcome entirely.",
       "seeAlso": ["Exclusion", "Occupation Class"]
     },
     {
