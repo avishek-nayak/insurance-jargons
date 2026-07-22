@@ -2,13 +2,11 @@
 import { getEntry } from 'astro:content';
 
 const entry = await getEntry('global', 'irdai');
-const { heading, note, resources, disclaimer } = entry.data;
-const year = new Date().getFullYear();
+const { heading, note, resources } = entry.data;
 ---
 
 <footer class="foot">
   <div class="shell">
-    <p class="eyebrow" style="color: var(--ink-faint);">Regulator</p>
     <h2 class="foot__title">{heading}</h2>
     <p class="foot__note">{note}</p>
 
@@ -22,15 +20,12 @@ const year = new Date().getFullYear();
         ))
       }
     </div>
-
-    <hr class="foot__rule" />
-    <p class="foot__disclaimer">{disclaimer} © {year} — All content on this build is placeholder text.</p>
   </div>
 
   <div class="signoff">
     <div class="shell signoff__inner">
       <div class="signoff__main">
-        <h2 class="signoff__title">Thanks for scrolling.</h2>
+        <h2 class="signoff__title">Designed by Avishek.</h2>
         <p class="signoff__note">Connect with me to discuss about new opportunities.</p>
 
         <div class="signoff__contacts">
