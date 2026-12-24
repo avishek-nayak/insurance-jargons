@@ -1,0 +1,184 @@
+---
+/** Flat Indian street-life drawings, 240 × 160. Decorative: the card text carries the meaning. */
+interface Props { name: string }
+const { name } = Astro.props;
+const bg: Record<string, string> = {
+  health: '#BFE6DD', 'term-life': '#FFD98A', 'savings-life': '#F7C6D3', motor: '#C5D6FB',
+  accident: '#FFCDB0', home: '#CFE8B0', travel: '#B5E1F5', crop: '#FFE27A',
+};
+---
+<svg class="illus" viewBox="0 0 240 160" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax slice">
+  <rect width="240" height="160" fill={bg[name] ?? '#E4E8FB'} />
+
+  {name === 'health' && (
+    <g>
+      <rect y="136" width="240" height="24" fill="#5C6B7A" />
+      <rect x="22" y="38" width="112" height="98" fill="#fff" />
+      <rect x="22" y="30" width="112" height="12" fill="#0B6E5F" />
+      <rect x="62" y="12" width="32" height="32" rx="6" fill="#0B6E5F" />
+      <path d="M75 19h6v6h6v6h-6v6h-6v-6h-6v-6h6z" fill="#fff" />
+      {[34, 60, 86, 112].map((x) => <rect x={x} y="54" width="12" height="16" fill="#7FC4DE" />)}
+      {[34, 112].map((x) => <rect x={x} y="84" width="12" height="16" fill="#7FC4DE" />)}
+      <rect x="62" y="96" width="32" height="40" fill="#23308F" />
+      <path d="M78 96v40" stroke="#fff" stroke-width="2" />
+      <rect x="54" y="88" width="48" height="8" fill="#FFB61E" />
+      <path d="M126 96h58l22 20h8a6 6 0 0 1 6 6v16h-94z" fill="#fff" />
+      <path d="M126 120h94v7h-94z" fill="#D13B2E" />
+      <path d="M182 101l16 15h-16z" fill="#7FC4DE" />
+      <rect x="160" y="88" width="14" height="8" rx="3" fill="#D13B2E" />
+      <text x="133" y="115" font-size="15" font-weight="800" fill="#D13B2E" font-family="sans-serif">108</text>
+      {[148, 198].map((x) => <g><circle cx={x} cy="139" r="11" fill="#1B1F3B" /><circle cx={x} cy="139" r="4.5" fill="#fff" /></g>)}
+    </g>
+  )}
+
+  {name === 'term-life' && (
+    <g>
+      <circle cx="196" cy="36" r="17" fill="#F08A1D" />
+      <rect y="136" width="240" height="24" fill="#B5762A" />
+      {/* father */}
+      <path d="M56 136V88q0-20 22-20t22 20v48z" fill="#23308F" />
+      <path d="M78 68v30" stroke="#fff" stroke-width="2.5" />
+      <rect x="72" y="58" width="12" height="14" fill="#9A5B34" />
+      <circle cx="78" cy="46" r="17" fill="#A9683E" />
+      <path d="M61 45q-1-21 17-21t17 21q-6-10-17-10t-17 10z" fill="#1B1F3B" />
+      <path d="M71 53q7-5 14 0" stroke="#1B1F3B" stroke-width="3.5" fill="none" stroke-linecap="round" />
+      {/* mother in a saree */}
+      <path d="M137 136V94q0-20 21-20t21 20v42z" fill="#C2185B" />
+      <path d="M144 78l33 34v24h-14l-24-46z" fill="#FFB61E" />
+      <path d="M150 74q8 9 16 0v-10h-16z" fill="#B97847" />
+      <circle cx="158" cy="53" r="16" fill="#C48552" />
+      <path d="M141 56q-4-24 17-24t17 24q-4-13-17-16-13 3-17 16z" fill="#1B1F3B" />
+      <circle cx="176" cy="60" r="7" fill="#1B1F3B" />
+      <circle cx="158" cy="46" r="2.2" fill="#D13B2E" />
+      {/* child */}
+      <path d="M101 136v-24q0-14 17-14t17 14v24z" fill="#0B6E5F" />
+      <circle cx="118" cy="85" r="14" fill="#B5723F" />
+      <path d="M104 84q0-16 14-16t14 16q-14-9-28 0z" fill="#1B1F3B" />
+      <path d="M113 90q5 5 10 0" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <path d="M100 104l-6 10M136 104l7 8" stroke="#B5723F" stroke-width="7" stroke-linecap="round" />
+    </g>
+  )}
+
+  {name === 'savings-life' && (
+    <g>
+      <rect y="136" width="240" height="24" fill="#8C2F4F" />
+      {/* gullak, the clay money pot */}
+      <path d="M120 50c38 0 58 22 58 46 0 22-20 40-58 40s-58-18-58-40c0-24 20-46 58-46z" fill="#C4622D" />
+      <path d="M66 82q54 18 108 0l4 14q-58 18-116 0z" fill="#fff" opacity=".9" />
+      {[82, 101, 120, 139, 158].map((x, i) => <circle cx={x} cy={[95, 98, 99, 98, 95][i]} r="4" fill="#C2185B" />)}
+      <path d="M108 50q-1-12 12-12t12 12z" fill="#A54E20" />
+      <rect x="104" y="58" width="32" height="6" rx="3" fill="#5C2408" />
+      <g>
+        <circle cx="120" cy="20" r="15" fill="#FFB61E" /><circle cx="120" cy="20" r="11" fill="#FFD36B" />
+        <path d="M114 14h12M114 19h12M114 14c10 0 10 9 0 9l8 6" stroke="#7A4B00" stroke-width="2.2" fill="none" />
+      </g>
+      {[[34, 130], [34, 120], [34, 110], [206, 130], [206, 120], [206, 110], [206, 100], [206, 90]].map(([x, y]) => (
+        <g><rect x={x - 17} y={y - 4} width="34" height="9" rx="4" fill="#FFB61E" /><path d={`M${x - 11} ${y + 1}h22`} stroke="#B97400" stroke-width="2" /></g>
+      ))}
+    </g>
+  )}
+
+  {name === 'motor' && (
+    <g>
+      <rect x="0" y="56" width="42" height="80" fill="#9FB6EC" /><rect x="46" y="76" width="34" height="60" fill="#AEC2F0" />
+      <rect x="192" y="46" width="48" height="90" fill="#9FB6EC" />
+      <rect y="132" width="240" height="28" fill="#4A5166" />
+      <path d="M0 148h240" stroke="#fff" stroke-width="3" stroke-dasharray="18 14" />
+      {/* hatchback */}
+      <path d="M12 130v-22q0-8 8-10l12-3 15-20q4-5 11-5h32q8 0 13 7l13 19 8 3q7 2 7 10v21z" fill="#D13B2E" />
+      <path d="M41 95l12-16q2-3 6-3h13v19zM79 76h11q5 0 8 4l10 15H79z" fill="#DDF1FA" />
+      <path d="M76 95v33" stroke="#9E2419" stroke-width="2" /><rect x="82" y="102" width="9" height="3" fill="#fff" />
+      <circle cx="126" cy="108" r="4" fill="#FFE27A" />
+      {[38, 104].map((x) => <g><circle cx={x} cy="131" r="13" fill="#1B1F3B" /><circle cx={x} cy="131" r="5.5" fill="#fff" /></g>)}
+      {/* scooter and rider */}
+      <path d="M150 127q0-19 18-21h20l5 16h11l-9-39" stroke="#0B6E5F" stroke-width="10" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M156 100h30" stroke="#1B1F3B" stroke-width="7" stroke-linecap="round" />
+      <path d="M188 82h14" stroke="#1B1F3B" stroke-width="5" stroke-linecap="round" />
+      <path d="M172 97l16 3 4 20" stroke="#23308F" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M163 97q-3-31 9-31t13 31z" fill="#FFB61E" />
+      <path d="M177 73l16 9" stroke="#B97847" stroke-width="6" stroke-linecap="round" />
+      <circle cx="175" cy="54" r="11" fill="#B97847" />
+      <path d="M162 56q-1-17 13-17t13 13h-13v6z" fill="#23308F" />
+      {[154, 208].map((x) => <g><circle cx={x} cy="133" r="11" fill="#1B1F3B" /><circle cx={x} cy="133" r="4.5" fill="#fff" /></g>)}
+    </g>
+  )}
+
+  {name === 'accident' && (
+    <g>
+      <rect y="136" width="240" height="24" fill="#A65A32" />
+      <rect x="22" y="30" width="60" height="46" rx="4" fill="#fff" /><path d="M46 40h12v8h8v10h-8v8H46v-8h-8V48h8z" fill="#0B6E5F" />
+      {/* bench */}
+      <rect x="22" y="108" width="62" height="8" fill="#23308F" /><path d="M32 116v20M74 116v20" stroke="#23308F" stroke-width="6" />
+      {/* person with plastered leg, sling and crutch */}
+      <path d="M124 104l-4 34" stroke="#23308F" stroke-width="15" stroke-linecap="round" />
+      <path d="M142 104l12 27" stroke="#fff" stroke-width="18" stroke-linecap="round" />
+      <path d="M143 113l12-5M147 122l12-5" stroke="#D5DAE6" stroke-width="2.5" />
+      <path d="M110 108V78q0-18 22-18t22 18v30z" fill="#0B6E5F" />
+      <rect x="126" y="50" width="12" height="13" fill="#9A5B34" />
+      <circle cx="132" cy="40" r="16" fill="#A9683E" />
+      <path d="M116 39q0-19 16-19t16 19q-8-8-32 0z" fill="#1B1F3B" />
+      <path d="M118 33l28-6" stroke="#fff" stroke-width="6" />
+      <path d="M118 62l26 28" stroke="#fff" stroke-width="4" />
+      <path d="M113 74l4 18h26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="148" cy="92" r="5.5" fill="#A9683E" />
+      <path d="M152 74l22 12" stroke="#A9683E" stroke-width="8" stroke-linecap="round" />
+      <path d="M170 66l12 70M162 68l16-4M171 88h10" stroke="#5C2408" stroke-width="5" stroke-linecap="round" />
+      <path d="M200 136l10-34 10 34z" fill="#F08A1D" /><path d="M206 116h8l3 9h-14z" fill="#fff" /><rect x="194" y="133" width="32" height="5" fill="#F08A1D" />
+    </g>
+  )}
+
+  {name === 'home' && (
+    <g>
+      <circle cx="30" cy="32" r="14" fill="#FFB61E" />
+      <rect y="136" width="240" height="24" fill="#5E8C3A" />
+      <rect x="52" y="52" width="126" height="84" fill="#FFF3DC" />
+      <rect x="44" y="44" width="142" height="11" fill="#C2185B" />
+      {/* roof tank */}
+      <path d="M140 18h30v26h-30z" fill="#1B1F3B" /><path d="M137 18h36l-5-6h-26z" fill="#3B4167" /><path d="M140 27h30M140 35h30" stroke="#3B4167" stroke-width="2" />
+      <path d="M60 44V32h48v12" stroke="#C2185B" stroke-width="4" fill="none" /><path d="M76 32v12M92 32v12" stroke="#C2185B" stroke-width="4" />
+      <rect x="66" y="72" width="30" height="30" fill="#7FC4DE" /><path d="M76 72v30M86 72v30" stroke="#23308F" stroke-width="3" /><rect x="62" y="102" width="38" height="5" fill="#C2185B" />
+      <rect x="116" y="76" width="32" height="60" fill="#8A4B20" /><circle cx="141" cy="107" r="2.5" fill="#FFB61E" />
+      {/* toran of leaves and flowers */}
+      <path d="M112 72h40" stroke="#F08A1D" stroke-width="5" />{[115, 123.5, 132, 140.5, 149].map((x) => <path d={`M${x - 4} 74h8l-4 11z`} fill="#0B6E5F" />)}
+      {/* tulsi */}
+      <rect x="192" y="112" width="28" height="24" fill="#D13B2E" /><rect x="188" y="107" width="36" height="7" fill="#FFF3DC" />
+      <circle cx="206" cy="92" r="12" fill="#2F7D32" /><circle cx="198" cy="99" r="8" fill="#2F7D32" /><circle cx="214" cy="99" r="8" fill="#2F7D32" />
+      <path d="M116 136h32l5 9h-42z" fill="#E6D3AC" />
+    </g>
+  )}
+
+  {name === 'travel' && (
+    <g>
+      <path d="M20 58h44a10 10 0 0 0 0-20 17 17 0 0 0-32-3 12 12 0 0 0-12 23zM164 98h36a9 9 0 0 0 0-18 14 14 0 0 0-27-2 10 10 0 0 0-9 20z" fill="#fff" />
+      <rect y="136" width="240" height="24" fill="#3C7EA3" />
+      <g transform="rotate(-14 142 48)">
+        <path d="M78 42h104q26 0 30 12-6 8-30 8H96z" fill="#fff" />
+        <path d="M78 42l-12-24h14l20 24z" fill="#D13B2E" /><path d="M138 54l-28 32h16l42-32z" fill="#23308F" /><path d="M146 42l-16-18h12l26 18z" fill="#23308F" />
+        {[108, 122, 136, 150, 164, 178].map((x) => <circle cx={x} cy="50" r="3" fill="#7FC4DE" />)}
+        <path d="M80 57q70 5 126 0-8 5-24 5H96z" fill="#FFB61E" />
+      </g>
+      <path d="M48 90V80h20v10" stroke="#5C2408" stroke-width="5" fill="none" />
+      <rect x="28" y="88" width="60" height="50" rx="6" fill="#C4622D" /><path d="M41 88v50M75 88v50" stroke="#8A3F16" stroke-width="5" />
+      <rect x="96" y="106" width="34" height="32" rx="8" fill="#0B6E5F" /><path d="M104 106q0-10 9-10t9 10" stroke="#0B6E5F" stroke-width="4" fill="none" /><rect x="103" y="118" width="20" height="12" rx="3" fill="#FFB61E" />
+    </g>
+  )}
+
+  {name === 'crop' && (
+    <g>
+      <circle cx="194" cy="42" r="22" fill="#F08A1D" />
+      <path d="M0 92q60-26 120-6t120-8v82H0z" fill="#7DAF45" />
+      <path d="M0 112q120-22 240 0v48H0z" fill="#5E8C3A" />
+      {[14, 36, 58, 150, 172, 194, 216].map((x, i) => (
+        <g><path d={`M${x} 154v-${44 + (i % 2) * 6}`} stroke="#B97400" stroke-width="3" />
+        {[0, 8, 16].map((d) => <path d={`M${x} ${112 - (i % 2) * 6 + d}q-9-2-9-10 9 1 9 10zM${x} ${112 - (i % 2) * 6 + d}q9-2 9-10-9 1-9 10z`} fill="#FFB61E" />)}</g>
+      ))}
+      <path d="M82 160v-46q0-20 23-20t23 20v46z" fill="#fff" />
+      <path d="M95 95l19 65h11L104 94z" fill="#C2185B" />
+      <rect x="99" y="84" width="12" height="13" fill="#7F4824" /><circle cx="105" cy="72" r="16" fill="#8F5730" />
+      <path d="M86 68q-2-22 19-22t19 22q-19-9-38 0z" fill="#D13B2E" /><path d="M88 60q17-10 33-1M92 52q12-5 24 0" stroke="#F08A1D" stroke-width="3" fill="none" />
+      <path d="M97 79q8-6 16 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" />
+      <path d="M126 112l12 18" stroke="#8F5730" stroke-width="8" stroke-linecap="round" />
+      <path d="M140 160V104" stroke="#5C2408" stroke-width="4" /><path d="M140 106q16-6 14-20" stroke="#4A5166" stroke-width="5" fill="none" />
+    </g>
+  )}
+</svg>

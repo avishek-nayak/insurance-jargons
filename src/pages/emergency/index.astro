@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Icon from '../../components/Icon.astro';
+const all = (await getCollection('folders')).sort((a, b) => a.data.order - b.data.order);
+const ready = all.find((f) => f.id === 'keep-ready')!;
+const folders = all.filter((f) => f !== ready);
+---
+<Base title="Emergency checklists | The Policy Dictionary" description="Step by step checklists for hospital, accident, theft, death, fire, flood, crop loss and rejected claims in India.">
+  <PageHead title="What has happened?" line="Open a folder. Follow the steps one by one." />
+  <p class="callrow"><a class="btn btn--sos" href="tel:112"><Icon name="phone" />Call 112 now</a><span>Someone is hurt or in danger? Call first. Read later.</span></p>
+  <h2 class="vh">Folders</h2>
+  <ul class="folders" role="list">
+    {folders.map((f) => (
+      <li><a class="folder" href={`/emergency/${f.id}/`}><Icon name={f.data.icon} /><strong>{f.data.title}</strong><span>{f.data.line}</span></a></li>
+    ))}
+  </ul>
+  <section class="band">
+    <div><h2>Nothing has happened? Good.</h2><p>Spend 10 minutes today, so that your family is not worried later.</p></div>
+    <a class="btn btn--light" href="/emergency/keep-ready/"><Icon name="ready" />{ready.data.title}</a>
+  </section>
+</Base>

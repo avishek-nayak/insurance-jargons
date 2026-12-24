@@ -1,34 +1,74 @@
 ---
+import '@fontsource-variable/anek-latin';
 import '../styles/global.css';
-import Footer from '../components/Footer.astro';
+import Icon from '../components/Icon.astro';
 
-interface Props {
-  title: string;
-  description?: string;
-}
+interface Props { title: string; description?: string }
+const {
+  title,
+  description = 'Understand insurance in simple words. Check your policy, find official help, and know what to do in an emergency.',
+} = Astro.props;
 
-const { title, description = 'A plain-language dictionary of Indian insurance vocabulary.' } = Astro.props;
+const nav = [
+  { href: '/', label: 'Home', icon: 'home' },
+  { href: '/check-policy/', label: 'Check my policy', icon: 'check' },
+  { href: '/official-help/', label: 'Official help', icon: 'help' },
+  { href: '/where-to-buy/', label: 'Where to buy', icon: 'buy' },
+  { href: '/emergency/', label: 'Emergency', icon: 'emergency' },
+];
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const here = (href: string) => (href === '/' ? path === '/' || path.startsWith('/insurance/') : path.startsWith(href));
+const current = (href: string) => (path === href ? 'page' : here(href) ? 'true' : undefined);
 ---
-
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="theme-color" content="#23308F" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      try { if (localStorage.getItem('big-text') === '1') document.documentElement.classList.add('big'); } catch (e) {}
+      document.documentElement.classList.add('js');
+    </script>
   </head>
   <body>
-    <header class="masthead shell">
-      <a class="masthead__mark" href={import.meta.env.BASE_URL}>The Policy <span>Dictionary</span></a>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="top">
+      <div class="shell top__in">
+        <a class="brand" href="/">The Policy Dictionary</a>
+        <button class="textsize" type="button" aria-pressed="false" data-textsize><span aria-hidden="true">A+</span> Bigger text</button>
+      </div>
     </header>
+    <nav class="nav" aria-label="Main">
+      <ul class="shell" role="list">
+        {nav.map((n) => (
+          <li><a href={n.href} aria-current={current(n.href)} class:list={{ 'nav--sos': n.icon === 'emergency' }}><Icon name={n.icon} /><span>{n.label}</span></a></li>
+        ))}
+      </ul>
+    </nav>
 
-    <main>
-      <slot />
-    </main>
+    <main id="main" tabindex="-1" class="shell"><slot /></main>
 
-    <Footer />
+    <footer class="foot">
+      <div class="shell">
+        <p>This website explains insurance in simple words. It does not sell insurance, and it is not legal or financial advice. Your policy paper is always the final word.</p>
+        <p>Designed by Avishek. <a href="mailto:workdesk.avishek@gmail.com">workdesk.avishek@gmail.com</a> <a href="tel:+919925403798">+91 99254 03798</a> <a href="https://linkedin.com/in/avisheknayak">LinkedIn</a> <a href="https://avisheknayak.vercel.app">Portfolio</a></p>
+      </div>
+    </footer>
+
+    <script>
+      const b = document.querySelector<HTMLButtonElement>('[data-textsize]')!;
+      const root = document.documentElement;
+      const sync = () => b.setAttribute('aria-pressed', String(root.classList.contains('big')));
+      sync();
+      b.addEventListener('click', () => {
+        const on = root.classList.toggle('big');
+        try { localStorage.setItem('big-text', on ? '1' : '0'); } catch {}
+        sync();
+      });
+    </script>
   </body>
 </html>

@@ -1,0 +1,65 @@
+{
+  "title": "Travel insurance",
+  "order": 7,
+  "short": "Travel",
+  "checkLabel": "travel policy",
+  "tagline": "Helps when a trip goes wrong.",
+  "what": "This covers you for a trip, in India or abroad. It can pay for a doctor abroad, lost bags, a lost passport or a cancelled trip. Some countries give a visa only if you have it.",
+  "example": "You fall ill in Dubai. You call the helpline on your policy. They guide you to a hospital and help with the bill.",
+  "covers": [
+    "Sudden illness or injury during the trip",
+    "Lost passport or checked-in bags",
+    "Trip cancelled or delayed for reasons listed in the policy"
+  ],
+  "notCovered": [
+    "Old illness, unless clearly included",
+    "Bags left without anyone watching",
+    "Cancelling because you changed your mind",
+    "Adventure sports, unless added"
+  ],
+  "questions": [
+    {
+      "question": "Is my BP, sugar or heart problem covered?",
+      "why": "Old illness is often not covered, or covered only in an emergency."
+    },
+    {
+      "question": "Is the medical cover enough for that country?",
+      "why": "Hospital bills in the USA and Europe are very high."
+    },
+    {
+      "question": "Which number do I call from abroad?",
+      "why": "Save it in your phone and also write it on paper."
+    },
+    {
+      "question": "For what reasons can I cancel and get money?",
+      "why": "Only the reasons listed in the policy count."
+    },
+    {
+      "question": "Is there an amount I must pay first?",
+      "why": "This is called the deductible, and it may be in dollars."
+    }
+  ],
+  "words": [
+    {
+      "term": "Medical evacuation",
+      "meaning": "Moving you to a better hospital or back to India."
+    },
+    {
+      "term": "Trip cancellation",
+      "meaning": "You cannot start the trip for a listed reason."
+    },
+    {
+      "term": "Checked-in baggage",
+      "meaning": "Bags you give to the airline. Hand bags are often not covered."
+    },
+    {
+      "term": "Deductible",
+      "meaning": "The first part of the bill, which you pay."
+    },
+    {
+      "term": "Schengen cover",
+      "meaning": "Insurance that meets the visa rules of many European countries."
+    }
+  ],
+  "tip": "Send a photo of your policy to one family member before you leave."
+}

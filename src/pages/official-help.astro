@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import official from '../data/official.json';
+import omb from '../data/ombudsman.json';
+const show = (p: string) => (p === '18004254732' ? '1800 4254 732' : p);
+---
+<Base title="Official insurance help in India | The Policy Dictionary" description="IRDAI, Bima Bharosa, Insurance Ombudsman offices and government insurance schemes, with phone numbers and official links.">
+  <PageHead title="Official help" line="Government offices, phone numbers and websites for insurance. All of them are free to contact." />
+
+  <div class="callrow">
+    <a class="btn" href="tel:155255"><Icon name="phone" />Call IRDAI: 155255</a>
+    <span>Free insurance helpline. Monday to Saturday, 8 am to 8 pm.<br />Other number: <a href="tel:18004254732">1800 4254 732</a>. Email: <a href="mailto:complaints@irdai.gov.in">complaints@irdai.gov.in</a></span>
+  </div>
+
+  <h2>How to complain, step by step</h2>
+  <ol class="ladder" role="list">
+    <li><strong>Complain to the company first.</strong> Write to its Grievance Redressal Officer. Keep the complaint number. Give them one month to reply.</li>
+    <li><strong>No reply, or a bad reply? Go to Bima Bharosa.</strong> This is IRDAI's complaint website. You can also call 155255.</li>
+    <li><strong>Still not solved? Go to the Insurance Ombudsman.</strong> It is free, and you do not need a lawyer. Go within one year. The claim must be ₹50 lakh or less.</li>
+    <li><strong>Last option: consumer court.</strong> You can file a case online on e-Jagriti.</li>
+  </ol>
+
+  <h2 id="ombudsman">Find your Insurance Ombudsman office</h2>
+  <div class="field js-only">
+    <label for="state">Choose your state</label>
+    <select id="state"><option value="">All states</option>{omb.states.map((s) => <option>{s}</option>)}</select>
+  </div>
+  <p class="count" role="status" data-count>{omb.offices.length} offices</p>
+  <ul class="offices" role="list">
+    {omb.offices.map((o) => (
+      <li data-states={o.states.join('|')}>
+        <h3>{o.city}</h3>
+        <p><strong>For:</strong> {o.area}</p>
+        <p>{o.address}</p>
+        <p class="contact"><a href={`tel:${o.phone.replace('-', '')}`}>{o.phone}</a><a href={`mailto:${o.email}`}>{o.email}</a></p>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Government websites</h2>
+  <ul class="companies" role="list">
+    {official.offices.map((o) => (
+      <li><div><h3>{o.name}</h3><p>{o.what}</p>{o.phone && <p>Phone: <a href={`tel:${o.phone}`}>{show(o.phone)}</a></p>}</div>
+      <a class="btn btn--line" href={o.url} target="_blank" rel="noopener">Open website<span class="vh"> of {o.name} (opens in a new tab)</span><Icon name="out" /></a></li>
+    ))}
+  </ul>
+
+  <h2>Government insurance schemes</h2>
+  <ul class="companies" role="list">
+    {official.schemes.map((o) => (
+      <li><div><h3>{o.name}</h3><p>{o.what}</p>{o.phone && <p>Phone: <a href={`tel:${o.phone}`}>{show(o.phone)}</a></p>}</div>
+      <a class="btn btn--line" href={o.url} target="_blank" rel="noopener">Open website<span class="vh"> of {o.name} (opens in a new tab)</span><Icon name="out" /></a></li>
+    ))}
+  </ul>
+
+  <section class="avoid" aria-labelledby="fraud-h">
+    <h2 id="fraud-h">Beware of fake calls</h2>
+    <ul class="marks marks--no" role="list">
+      <li><Icon name="cross" /><span>IRDAI never sells insurance and never calls to offer a bonus.</span></li>
+      <li><Icon name="cross" /><span>Never share your OTP, PIN or password.</span></li>
+      <li><Icon name="cross" /><span>Never pay a “fee” to get your claim money.</span></li>
+    </ul>
+    <p>Lost money to a fake call? Call <a href="tel:1930">1930</a> at once.</p>
+  </section>
+  <p class="small">Details checked on {official.checkedOn} with IRDAI and the Council for Insurance Ombudsmen. Some government websites open only from inside India.</p>
+</Base>
+
+<script>
+  const sel = document.querySelector<HTMLSelectElement>('#state')!;
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-states]')];
+  const apply = () => {
+    let n = 0;
+    rows.forEach((r) => { r.hidden = !!sel.value && !r.dataset.states!.split('|').includes(sel.value); if (!r.hidden) n++; });
+    document.querySelector('[data-count]')!.textContent =
+      n === 1 ? '1 office for your state' : sel.value ? `${n} offices for your state. Check which one covers your district.` : `${n} offices`;
+  };
+  sel.addEventListener('change', apply);
+  apply();
+</script>

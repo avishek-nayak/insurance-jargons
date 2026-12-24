@@ -1,0 +1,71 @@
+{
+  "title": "Life insurance with savings",
+  "order": 3,
+  "short": "Life savings",
+  "checkLabel": "savings policy",
+  "tagline": "Mixes life cover with saving or investing.",
+  "what": "Part of your money buys life cover. The rest is saved or invested. Names you may hear are endowment, money-back, ULIP and pension plan. These cost more and usually give a smaller life cover than a term plan.",
+  "example": "You pay ₹50,000 a year for 15 years. You may get a lump sum at the end. If you stop early, you may get back less than you paid.",
+  "covers": [
+    "A payment to your family if you pass away",
+    "A payment when the policy ends, if you have paid all premiums"
+  ],
+  "notCovered": [
+    "Your full money back if you stop early",
+    "Bonus or returns that are only “expected”",
+    "Loss in value if the plan invests in the share market"
+  ],
+  "questions": [
+    {
+      "question": "How much is guaranteed in writing?",
+      "why": "“Expected” or “projected” returns are not a promise."
+    },
+    {
+      "question": "If I stop after 3 years, how much will I get back?",
+      "why": "Ask for the exact rupee amount for each year. This is the surrender value."
+    },
+    {
+      "question": "For how many years must I pay?",
+      "why": "It may be 10 or 15 years, not one payment. Check that you can afford it."
+    },
+    {
+      "question": "Is this linked to the share market?",
+      "why": "If yes, the value can go down as well as up."
+    },
+    {
+      "question": "What charges will you cut from my money?",
+      "why": "Charges reduce what is actually invested."
+    },
+    {
+      "question": "Is this insurance or a fixed deposit?",
+      "why": "Some sellers call insurance an “FD”. It is not one."
+    }
+  ],
+  "words": [
+    {
+      "term": "Maturity benefit",
+      "meaning": "The money you get when the policy ends."
+    },
+    {
+      "term": "Surrender value",
+      "meaning": "The money you get if you stop early."
+    },
+    {
+      "term": "Bonus",
+      "meaning": "Extra money the company may add. Often not guaranteed."
+    },
+    {
+      "term": "ULIP",
+      "meaning": "A plan that puts part of your money in the market."
+    },
+    {
+      "term": "Lock-in period",
+      "meaning": "The years when you cannot take your money out."
+    },
+    {
+      "term": "Paid-up policy",
+      "meaning": "You stopped paying, so the policy continues with a smaller amount."
+    }
+  ],
+  "tip": "A bank does not need you to buy insurance to give you a locker, loan or FD. If someone forces you, you can complain."
+}

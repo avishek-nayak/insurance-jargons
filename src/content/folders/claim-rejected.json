@@ -1,0 +1,51 @@
+{
+  "title": "My claim was rejected",
+  "order": 8,
+  "line": "A rejection is not the end. You can complain free of cost",
+  "icon": "letter",
+  "calls": [
+    {
+      "label": "IRDAI helpline",
+      "number": "155255",
+      "use": "Monday to Saturday, 8 am to 8 pm"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Step 1. Ask why",
+      "steps": [
+        "Ask the company for the reason in writing.",
+        "Ask which line of the policy they used.",
+        "Read that line in your own policy."
+      ]
+    },
+    {
+      "title": "Step 2. Complain to the company",
+      "steps": [
+        "Email the Grievance Redressal Officer. The address is in your policy.",
+        "Attach your papers and keep the complaint number.",
+        "Note the date. They get one month to reply."
+      ]
+    },
+    {
+      "title": "Step 3. Complain to IRDAI",
+      "steps": [
+        "Use the Bima Bharosa website, or call 155255.",
+        "Keep the token number."
+      ]
+    },
+    {
+      "title": "Step 4. Go to the Insurance Ombudsman",
+      "steps": [
+        "You can go here if there is no reply in one month, or you do not agree with the reply.",
+        "Go within one year. The claim must be ₹50 lakh or less.",
+        "It is free, and you do not need a lawyer."
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not pay an agent who promises to get your claim passed.",
+    "Do not go to court and the Ombudsman for the same case. The Ombudsman will not take it."
+  ],
+  "note": "See the Official help page for links and the Ombudsman office for your state."
+}

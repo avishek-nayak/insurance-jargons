@@ -1,0 +1,59 @@
+{
+  "title": "Someone is going to hospital",
+  "order": 1,
+  "line": "For sudden illness, an accident or a planned operation",
+  "icon": "hospital",
+  "calls": [
+    {
+      "label": "Any emergency",
+      "number": "112",
+      "use": "Police, fire and ambulance"
+    },
+    {
+      "label": "Ambulance",
+      "number": "108",
+      "use": "Free in most states"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Right now",
+      "steps": [
+        "Get medical help first. Insurance can wait.",
+        "If there is time, choose a cashless hospital from your insurance app or card."
+      ]
+    },
+    {
+      "title": "At the hospital",
+      "steps": [
+        "Go to the insurance desk. Some hospitals call it the TPA desk.",
+        "Show the health card and one photo ID, such as Aadhaar.",
+        "Ask them to send the cashless request now. The company must reply within 1 hour.",
+        "Call the number on your health card. Write down the claim number they give you."
+      ]
+    },
+    {
+      "title": "On the day you go home",
+      "steps": [
+        "Ask for the final bill with every item listed.",
+        "The company must give final approval within 3 hours of the hospital's request.",
+        "Ask which items you must pay for yourself, and why."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Discharge summary",
+        "Final bill and all payment receipts",
+        "Doctor's prescriptions and medicine bills",
+        "Test reports, X-rays and scans"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not sign a blank form.",
+    "Do not hide an old illness from the doctor or the company.",
+    "Do not leave without the discharge summary."
+  ],
+  "note": "If cashless is refused, do not panic. Pay the bill, keep every original paper, and ask the company for a reimbursement claim."
+}

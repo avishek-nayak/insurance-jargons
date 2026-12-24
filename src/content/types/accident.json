@@ -1,117 +1,65 @@
 {
-  "title": "Personal Accident",
-  "slug": "accident",
-  "order": 3,
-  "tagline": "Income cover when a body stops working.",
-  "intro": "Placeholder intro copy. This paragraph explains, in the plainest possible language, what this category of policy actually does — not whether you should buy one. Editors replace this text in the CMS.",
-  "termCountLabel": "11 terms",
-  "jargon": [
-    {
-      "term": "Accidental Death Benefit",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. The amount paid when death results from a covered accident, as distinct from death by illness or natural causes.",
-      "seeAlso": ["Capital Sum Insured"]
-    },
-    {
-      "term": "Capital Sum Insured",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. The headline figure against which every other benefit in the contract is calculated as a percentage."
-    },
-    {
-      "term": "Permanent Total Disablement",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. A defined category of permanent loss that triggers the full benefit. The definition in the contract governs, not medical opinion alone.",
-      "seeAlso": ["Permanent Partial Disablement"]
-    },
-    {
-      "term": "Permanent Partial Disablement",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. A defined category of permanent loss that triggers a listed percentage of the capital sum insured.",
-      "example": "Placeholder example. Contracts usually carry a table assigning a fixed percentage to each listed loss."
-    },
-    {
-      "term": "Temporary Total Disablement",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. A weekly benefit paid while the insured is medically unable to work, usually capped by both amount and number of weeks."
-    },
-    {
-      "term": "Hazardous Activity",
-      "category": "noun · limits",
-      "definition": "Dummy definition text. A named category of activity that the contract treats differently, often excluding it or pricing it separately. Definitions vary sharply between insurers.",
-      "seeAlso": ["Exclusion", "Occupation Class"]
-    },
-    {
-      "term": "Occupation Class",
-      "category": "noun · eligibility",
-      "definition": "Dummy definition text. A risk grouping assigned by the insurer based on stated work, which affects both price and eligibility."
-    },
-    {
-      "term": "Exclusion",
-      "category": "noun · limits",
-      "definition": "Dummy definition text. A circumstance listed in the contract under which no payout is made."
-    },
-    {
-      "term": "Weekly Benefit",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. A recurring amount paid during a qualifying period of disablement, subject to a stated maximum duration."
-    },
-    {
-      "term": "Carriage of Remains",
-      "category": "noun · add-on",
-      "definition": "Dummy definition text. A small listed benefit covering transport costs, typically expressed as a fixed cap or a percentage."
-    },
-    {
-      "term": "Cumulative Bonus",
-      "category": "noun · payout",
-      "definition": "Dummy definition text. An increase in the capital sum insured granted for each claim-free period, up to a stated ceiling."
-    }
+  "title": "Personal accident insurance",
+  "order": 5,
+  "short": "Accident",
+  "checkLabel": "accident policy",
+  "tagline": "Pays if an accident causes death or disability.",
+  "what": "This pays a fixed amount if an accident causes death, or if you lose the use of a hand, leg or eye. Some policies also pay weekly money while you cannot work.",
+  "example": "Meena has a ₹10 lakh cover. An accident takes away the sight of one eye. Her policy's table says 50%, so she gets ₹5 lakh.",
+  "covers": [
+    "Death due to an accident",
+    "Permanent disability due to an accident",
+    "Weekly income while you cannot work, if included"
+  ],
+  "notCovered": [
+    "Illness, such as fever or heart attack",
+    "Injury after drinking alcohol or taking drugs",
+    "Injury you cause to yourself",
+    "Risky sports, unless added"
   ],
   "questions": [
     {
-      "question": "Placeholder question one — how does this contract define a hazardous activity?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+      "question": "How much is paid for each type of injury?",
+      "why": "Ask for the full percentage table."
     },
     {
-      "question": "Placeholder question two — which occupation class has been applied, and why?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+      "question": "Is my kind of work covered?",
+      "why": "Drivers, electricians and construction workers may pay a different price."
     },
     {
-      "question": "Placeholder question three — what percentage table governs partial disablement?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+      "question": "Will I get money every week if I cannot work?",
+      "why": "Ask how much and for how many weeks."
     },
     {
-      "question": "Placeholder question four — how long can a weekly benefit run?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+      "question": "Are hospital bills covered too?",
+      "why": "Many accident policies do not pay hospital bills."
     },
     {
-      "question": "Placeholder question five — what proof of the accident is required at claim time?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
-    },
-    {
-      "question": "Placeholder question six — is the cover worldwide or territory-limited?",
-      "why": "Dummy rationale text explaining what a clear answer to this question tells the buyer."
+      "question": "Is riding a two-wheeler covered?",
+      "why": "Get the answer in writing."
     }
   ],
-  "redFlags": [
+  "words": [
     {
-      "flag": "Placeholder red flag one — the hazardous activity list is described as 'not applicable to you'.",
-      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+      "term": "Permanent total disability",
+      "meaning": "You can never work again because of the accident."
     },
     {
-      "flag": "Placeholder red flag two — an occupation is entered differently from the actual one.",
-      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+      "term": "Permanent partial disability",
+      "meaning": "You lose part of the body or its use for ever."
     },
     {
-      "flag": "Placeholder red flag three — the disablement percentage table is not shared.",
-      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+      "term": "Temporary total disability",
+      "meaning": "You cannot work for some time, but will recover."
     },
     {
-      "flag": "Placeholder red flag four — 'all accidents are covered' is stated without qualification.",
-      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+      "term": "Capital sum insured",
+      "meaning": "The full amount of your cover."
     },
     {
-      "flag": "Placeholder red flag five — the territory clause is left unexplained.",
-      "detail": "Dummy detail text describing why this signal should stop a purchase outright."
+      "term": "Hazardous activity",
+      "meaning": "An activity the company calls dangerous."
     }
-  ]
+  ],
+  "tip": "Check your bank passbook for a ₹20 debit. It may be PMSBY, a government accident cover of up to ₹2 lakh."
 }
