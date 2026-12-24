@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import TypeDetail from '../../components/TypeDetail.astro';
+import TypeActions from '../../components/TypeActions.astro';
+export async function getStaticPaths() {
+  return (await getCollection('types')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<Base title={`${entry.data.title} in simple words | The Policy Dictionary`} description={`${entry.data.title}: what it covers, what it does not, and what to ask before you buy.`}>
+  <PageHead title={entry.data.title} line={entry.data.tagline} />
+  <h2>What it means</h2>
+  <div class="prose"><TypeDetail entry={entry} /><TypeActions entry={entry} /></div>
+</Base>

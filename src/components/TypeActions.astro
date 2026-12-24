@@ -1,0 +1,10 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+interface Props { entry: CollectionEntry<'types'> }
+const { entry } = Astro.props;
+---
+<div class="actions">
+  <a class="btn" href={`/check-policy/?type=${entry.id}`}><Icon name="check" />Check my {entry.data.checkLabel}</a>
+  <a class="btn btn--line" href={`/where-to-buy/?type=${entry.id}`}>See companies</a>
+</div>

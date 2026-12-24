@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Icon from '../../components/Icon.astro';
+export async function getStaticPaths() {
+  return (await getCollection('folders')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const f = entry.data;
+const total = f.groups.reduce((n, g) => n + g.steps.length, 0);
+---
+<Base title={`${f.title}: checklist | The Policy Dictionary`} description={`${f.title}. ${f.line}. Simple steps to follow.`}>
+  <PageHead title={f.title} line={f.line} back={{ href: '/emergency/', label: 'Back to all folders' }} />
+
+  {f.calls.length > 0 && (
+    <ul class="calls" role="list">
+      {f.calls.map((c) => <li><a class="btn btn--sos" href={`tel:${c.number}`}><Icon name="phone" /><span>Call {c.number}</span></a><span><strong>{c.label}</strong><br />{c.use}</span></li>)}
+    </ul>
+  )}
+
+  <div class="checklist" data-list={entry.id}>
+    <p class="progress js-only"><strong role="status" data-progress>0 of {total} done</strong><progress max={total} value="0" aria-hidden="true"></progress><span>Tick each step when you finish. Your ticks are saved on this device.</span></p>
+    {f.groups.map((g, gi) => (
+      <fieldset>
+        <legend><h2>{g.title}</h2></legend>
+        {g.steps.map((s, si) => (
+          <label class="step"><input type="checkbox" id={`${entry.id}-${gi}-${si}`} data-key={s} /><span>{s}</span></label>
+        ))}
+      </fieldset>
+    ))}
+  </div>
+
+  <section class="avoid" aria-labelledby="avoid-h">
+    <h2 id="avoid-h">Do not do this</h2>
+    <ul class="marks marks--no" role="list">{f.avoid.map((a) => <li><Icon name="cross" /><span>{a}</span></li>)}</ul>
+  </section>
+  {f.note && <p class="tip">{f.note}</p>}
+
+  <div class="actions">
+    <button class="btn js-only" type="button" data-print><Icon name="print" />Print this list</button>
+    <a class="btn btn--line" href="/official-help/">See official help</a>
+    <button class="btn btn--line js-only" type="button" data-clear>Clear all ticks</button>
+  </div>
+</Base>
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-list]')!;
+  const inputs = [...box.querySelectorAll<HTMLInputElement>('input')];
+  const key = `ticks:${box.dataset.list}`;
+  const status = box.querySelector('[data-progress]')!;
+  const bar = box.querySelector('progress')!;
+  // Ticks are stored by the words of the step, so changing the list later never ticks the wrong step.
+  let saved: string[] = [];
+  try { saved = JSON.parse(localStorage.getItem(key) ?? '[]'); } catch {}
+  const update = () => {
+    const done = inputs.filter((i) => i.checked).length;
+    status.textContent = done === inputs.length ? 'All steps done' : `${done} of ${inputs.length} done`;
+    bar.value = done;
+  };
+  const save = () => {
+    try { localStorage.setItem(key, JSON.stringify(inputs.filter((i) => i.checked).map((i) => i.dataset.key))); } catch {}
+    update();
+  };
+  inputs.forEach((i) => { i.checked = saved.includes(i.dataset.key!); i.addEventListener('change', save); });
+  update();
+  document.querySelector('[data-print]')!.addEventListener('click', () => print());
+  document.querySelector('[data-clear]')!.addEventListener('click', () => {
+    inputs.forEach((i) => (i.checked = false));
+    save();
+    inputs[0].focus();
+  });
+</script>

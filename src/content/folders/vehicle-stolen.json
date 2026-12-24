@@ -1,0 +1,53 @@
+{
+  "title": "Car or bike stolen",
+  "order": 3,
+  "line": "What to do in the first 24 hours",
+  "icon": "key",
+  "calls": [
+    {
+      "label": "Police",
+      "number": "112",
+      "use": "Report the theft"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Right now",
+      "steps": [
+        "Check that the vehicle was not towed. Ask nearby shops or the traffic police.",
+        "Call 112, or go to the nearest police station.",
+        "File an FIR and keep a copy."
+      ]
+    },
+    {
+      "title": "The same day",
+      "steps": [
+        "Call your insurance company. Write down the claim number.",
+        "If you have a vehicle loan, tell the bank."
+      ]
+    },
+    {
+      "title": "In the next few days",
+      "steps": [
+        "Write to the RTO about the theft.",
+        "Fill in the claim form from the insurance company.",
+        "Ask the police for the “non-traceable” report. It can take a few months."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "FIR copy",
+        "Registration certificate (RC)",
+        "Insurance policy",
+        "All original keys",
+        "Non-traceable report from the police"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not wait to file the FIR. Delay can hurt your claim.",
+    "Do not say you have both keys if one is lost. Tell the truth."
+  ],
+  "note": ""
+}

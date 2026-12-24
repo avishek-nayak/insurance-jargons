@@ -1,0 +1,246 @@
+{
+  "offices": [
+    {
+      "city": "Ahmedabad",
+      "phone": "079-25501201",
+      "email": "oio.ahmedabad@cioins.co.in",
+      "area": "Gujarat, Dadra and Nagar Haveli, Daman and Diu",
+      "address": "Jeevan Prakash Building, 6th Floor, Tilak Marg, Relief Road, Ahmedabad 380001",
+      "states": [
+        "Dadra and Nagar Haveli and Daman and Diu",
+        "Gujarat"
+      ]
+    },
+    {
+      "city": "Bengaluru",
+      "phone": "080-26652048",
+      "email": "oio.bengaluru@cioins.co.in",
+      "area": "Karnataka",
+      "address": "Jeevan Soudha Building, Ground Floor, 19/19, 24th Main Road, JP Nagar 1st Phase, Bengaluru 560078",
+      "states": [
+        "Karnataka"
+      ]
+    },
+    {
+      "city": "Bhopal",
+      "phone": "0755-2769201",
+      "email": "oio.bhopal@cioins.co.in",
+      "area": "Madhya Pradesh, Chhattisgarh",
+      "address": "1st Floor, Jeevan Shikha, 60-B, Hoshangabad Road, Opp. Gayatri Mandir, Arera Hills, Bhopal 462011",
+      "states": [
+        "Chhattisgarh",
+        "Madhya Pradesh"
+      ]
+    },
+    {
+      "city": "Bhubaneswar",
+      "phone": "0674-2596461",
+      "email": "oio.bhubaneswar@cioins.co.in",
+      "area": "Odisha",
+      "address": "62, Forest Park, Bhubaneswar 751009",
+      "states": [
+        "Odisha"
+      ]
+    },
+    {
+      "city": "Chandigarh",
+      "phone": "0172-2706468",
+      "email": "oio.chandigarh@cioins.co.in",
+      "area": "Punjab, Haryana (except Gurugram, Faridabad, Sonepat and Bahadurgarh), Himachal Pradesh, Jammu and Kashmir, Ladakh, Chandigarh",
+      "address": "Jeevan Deep Building, SCO 20-27, Ground Floor, Sector 17-A, Chandigarh 160017",
+      "states": [
+        "Chandigarh",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jammu and Kashmir",
+        "Ladakh",
+        "Punjab"
+      ]
+    },
+    {
+      "city": "Chennai",
+      "phone": "044-24333668",
+      "email": "oio.chennai@cioins.co.in",
+      "area": "Tamil Nadu, Puducherry town and Karaikal",
+      "address": "Fatima Akhtar Court, 4th Floor, 453 Anna Salai, Teynampet, Chennai 600018",
+      "states": [
+        "Puducherry",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "city": "Delhi",
+      "phone": "011-46013992",
+      "email": "oio.delhi@cioins.co.in",
+      "area": "Delhi, and Gurugram, Faridabad, Sonepat and Bahadurgarh in Haryana",
+      "address": "2/2 A, Universal Insurance Building, Asaf Ali Road, New Delhi 110002",
+      "states": [
+        "Delhi",
+        "Haryana"
+      ]
+    },
+    {
+      "city": "Guwahati",
+      "phone": "0361-2632204",
+      "email": "oio.guwahati@cioins.co.in",
+      "area": "Assam, Meghalaya, Manipur, Mizoram, Arunachal Pradesh, Nagaland, Tripura",
+      "address": "Jeevan Nivesh, 5th Floor, Near Pan Bazar, S.S. Road, Guwahati 781001",
+      "states": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Tripura"
+      ]
+    },
+    {
+      "city": "Hyderabad",
+      "phone": "040-23312122",
+      "email": "oio.hyderabad@cioins.co.in",
+      "area": "Andhra Pradesh, Telangana, Yanam",
+      "address": "6-2-46, 1st Floor, Moin Court, Lane Opp. Hyundai Showroom, A.C. Guards, Lakdi-Ka-Pool, Hyderabad 500004",
+      "states": [
+        "Andhra Pradesh",
+        "Puducherry",
+        "Telangana"
+      ]
+    },
+    {
+      "city": "Jaipur",
+      "phone": "0141-2740363",
+      "email": "oio.jaipur@cioins.co.in",
+      "area": "Rajasthan",
+      "address": "Jeevan Nidhi II Building, Ground Floor, Bhawani Singh Marg, Jaipur 302005",
+      "states": [
+        "Rajasthan"
+      ]
+    },
+    {
+      "city": "Kochi",
+      "phone": "0484-2358759",
+      "email": "oio.ernakulam@cioins.co.in",
+      "area": "Kerala, Lakshadweep, Mahe",
+      "address": "10th Floor, Jeevan Prakash, LIC Building, Opp. Maharaja's College Ground, M.G. Road, Kochi 682011",
+      "states": [
+        "Kerala",
+        "Lakshadweep",
+        "Puducherry"
+      ]
+    },
+    {
+      "city": "Kolkata",
+      "phone": "033-22124339",
+      "email": "oio.kolkata@cioins.co.in",
+      "area": "West Bengal, Sikkim, Andaman and Nicobar Islands",
+      "address": "Hindustan Building Annexe, 7th Floor, 4 C.R. Avenue, Kolkata 700072",
+      "states": [
+        "Andaman and Nicobar Islands",
+        "Sikkim",
+        "West Bengal"
+      ]
+    },
+    {
+      "city": "Lucknow",
+      "phone": "0522-4002082",
+      "email": "oio.lucknow@cioins.co.in",
+      "area": "Uttar Pradesh: central and eastern districts, such as Lucknow, Kanpur, Varanasi, Prayagraj, Gorakhpur and Jhansi",
+      "address": "6th Floor, Jeevan Bhawan Phase II, Nawal Kishore Road, Hazratganj, Lucknow 226001",
+      "states": [
+        "Uttar Pradesh"
+      ]
+    },
+    {
+      "city": "Mumbai",
+      "phone": "022-69038800",
+      "email": "oio.mumbai@cioins.co.in",
+      "area": "Mumbai (except M/East, M/West, N, S and T wards)",
+      "address": "3rd Floor, Jeevan Seva Annexe, S.V. Road, Santacruz West, Mumbai 400054",
+      "states": [
+        "Maharashtra"
+      ]
+    },
+    {
+      "city": "Noida",
+      "phone": "0120-4027589",
+      "email": "oio.noida@cioins.co.in",
+      "area": "Uttarakhand, and western districts of Uttar Pradesh, such as Noida, Ghaziabad, Agra, Meerut, Bareilly and Mathura",
+      "address": "Bhagwan Sahai Palace, 4th Floor, Main Road, Naya Bans, Sector 15, Noida 201301",
+      "states": [
+        "Uttar Pradesh",
+        "Uttarakhand"
+      ]
+    },
+    {
+      "city": "Patna",
+      "phone": "0612-2547068",
+      "email": "oio.patna@cioins.co.in",
+      "area": "Bihar, Jharkhand",
+      "address": "2nd Floor, Lalit Bhawan, Bailey Road, Patna 800001",
+      "states": [
+        "Bihar",
+        "Jharkhand"
+      ]
+    },
+    {
+      "city": "Pune",
+      "phone": "020-24471175",
+      "email": "oio.pune@cioins.co.in",
+      "area": "Goa, and Maharashtra (except Mumbai, Navi Mumbai, Thane, Palghar and Raigad)",
+      "address": "Jeevan Darshan Building, 3rd Floor, N.C. Kelkar Road, Narayan Peth, Pune 411030",
+      "states": [
+        "Goa",
+        "Maharashtra"
+      ]
+    },
+    {
+      "city": "Thane",
+      "phone": "022-20812868",
+      "email": "oio.thane@cioins.co.in",
+      "area": "Navi Mumbai, Thane, Raigad and Palghar districts, and M/East, M/West, N, S and T wards of Mumbai",
+      "address": "Jeevan Chintamani Building, 2nd Floor, Near New RTO Office, Louis Wadi, Thane West 400604",
+      "states": [
+        "Maharashtra"
+      ]
+    }
+  ],
+  "states": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Ladakh",
+    "Lakshadweep",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ]
+}

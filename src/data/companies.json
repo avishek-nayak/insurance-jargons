@@ -1,0 +1,714 @@
+[
+  {
+    "name": "Acko General Insurance",
+    "url": "https://www.acko.com/",
+    "types": [
+      "health",
+      "motor",
+      "travel"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Acko Life Insurance",
+    "url": "https://www.acko.com/life-insurance/",
+    "types": [
+      "term-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Aditya Birla Health Insurance",
+    "url": "https://www.adityabirlahealthinsurance.com/",
+    "types": [
+      "health",
+      "accident"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Aditya Birla Sun Life Insurance",
+    "url": "https://lifeinsurance.adityabirlacapital.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Ageas Federal Life Insurance",
+    "url": "https://www.ageasfederal.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Agriculture Insurance Company of India",
+    "url": "https://www.aicofindia.com/",
+    "types": [
+      "crop"
+    ],
+    "kind": "General insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "Aviva Life Insurance",
+    "url": "https://www.avivaindia.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Axis Max Life Insurance",
+    "url": "https://www.axismaxlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Bajaj General Insurance",
+    "url": "https://www.bajajgeneralinsurance.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident",
+      "crop"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Bajaj Allianz General"
+  },
+  {
+    "name": "Bajaj Life Insurance",
+    "url": "https://www.bajajlifeinsurance.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Bajaj Allianz Life"
+  },
+  {
+    "name": "Bandhan Life Insurance",
+    "url": "https://www.bandhanlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Aegon Life"
+  },
+  {
+    "name": "Bharti Life Insurance",
+    "url": "https://www.bhartiaxa.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Bharti AXA Life"
+  },
+  {
+    "name": "Canara HSBC Life Insurance",
+    "url": "https://www.canarahsbclife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Care Health Insurance",
+    "url": "https://www.careinsurance.com/",
+    "types": [
+      "health",
+      "travel",
+      "accident"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": "Religare Health"
+  },
+  {
+    "name": "Cholamandalam MS General Insurance",
+    "url": "https://www.cholainsurance.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "CreditAccess Life Insurance",
+    "url": "https://www.creditaccesslife.in/",
+    "types": [
+      "term-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Edelweiss Life Insurance",
+    "url": "https://www.edelweisslife.in/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Edelweiss Tokio Life"
+  },
+  {
+    "name": "Galaxy Health Insurance",
+    "url": "https://www.galaxyhealth.com/",
+    "types": [
+      "health",
+      "accident"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Generali Central Insurance",
+    "url": "https://www.generalicentralinsurance.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Future Generali"
+  },
+  {
+    "name": "Generali Central Life Insurance",
+    "url": "https://www.generalicentrallife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Future Generali Life"
+  },
+  {
+    "name": "Go Digit General Insurance",
+    "url": "https://www.godigit.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Go Digit Life Insurance",
+    "url": "https://www.godigit.com/life",
+    "types": [
+      "term-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "HDFC ERGO General Insurance",
+    "url": "https://www.hdfcergo.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "HDFC Life Insurance",
+    "url": "https://www.hdfclife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "ICICI Life Insurance",
+    "url": "https://www.icicilife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "ICICI Prudential Life"
+  },
+  {
+    "name": "ICICI Lombard General Insurance",
+    "url": "https://www.icicilombard.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "IFFCO Tokio General Insurance",
+    "url": "https://www.iffcotokio.co.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "IndiaFirst Life Insurance",
+    "url": "https://www.indiafirstlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "IndusInd General Insurance",
+    "url": "https://www.indusindinsurance.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Reliance General"
+  },
+  {
+    "name": "IndusInd Nippon Life Insurance",
+    "url": "https://www.indusindnipponlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": "Reliance Nippon Life"
+  },
+  {
+    "name": "Kiwi General Insurance",
+    "url": "https://www.kiwiinsurance.com/",
+    "types": [
+      "motor"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Kotak Mahindra Life Insurance",
+    "url": "https://www.kotaklife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Kshema General Insurance",
+    "url": "https://kshema.co/",
+    "types": [
+      "crop",
+      "home",
+      "accident",
+      "motor"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Liberty General Insurance",
+    "url": "https://www.libertyinsurance.in/",
+    "types": [
+      "health",
+      "motor",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Life Insurance Corporation of India (LIC)",
+    "url": "https://licindia.in/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "Magma General Insurance",
+    "url": "https://www.magmainsurance.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Magma HDI"
+  },
+  {
+    "name": "ManipalCigna Health Insurance",
+    "url": "https://www.manipalcigna.com/",
+    "types": [
+      "health",
+      "travel"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Narayana Health Insurance",
+    "url": "https://narayanahealth.insurance/",
+    "types": [
+      "health"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "National Insurance",
+    "url": "https://nationalinsurance.nic.co.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "Navi General Insurance",
+    "url": "https://navi.com/insurance",
+    "types": [
+      "health"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "The New India Assurance",
+    "url": "https://www.newindia.co.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "Niva Bupa Health Insurance",
+    "url": "https://www.nivabupa.com/",
+    "types": [
+      "health",
+      "accident"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": "Max Bupa"
+  },
+  {
+    "name": "The Oriental Insurance Company",
+    "url": "https://orientalinsurance.org.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "PNB MetLife India Insurance",
+    "url": "https://www.pnbmetlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Pramerica Life Insurance",
+    "url": "https://www.pramericalife.in/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Prudential HCL Health Insurance",
+    "url": "https://prudentialhealth.in/",
+    "types": [
+      "health"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Raheja QBE General Insurance",
+    "url": "https://www.rahejaqbe.com/",
+    "types": [
+      "health",
+      "motor"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Royal Sundaram General Insurance",
+    "url": "https://www.royalsundaram.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "SBI General Insurance",
+    "url": "https://www.sbigeneral.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "SBI Life Insurance",
+    "url": "https://www.sbilife.co.in/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Shriram General Insurance",
+    "url": "https://www.shriramgi.com/",
+    "types": [
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Shriram Life Insurance",
+    "url": "https://www.shriramlife.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Star Health and Allied Insurance",
+    "url": "https://www.starhealth.in/",
+    "types": [
+      "health",
+      "travel",
+      "accident"
+    ],
+    "kind": "Health insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Star Union Dai-ichi Life Insurance",
+    "url": "https://www.sudlife.in/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Tata AIA Life Insurance",
+    "url": "https://www.tataaia.com/",
+    "types": [
+      "term-life",
+      "savings-life"
+    ],
+    "kind": "Life insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Tata AIG General Insurance",
+    "url": "https://www.tataaig.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "United India Insurance",
+    "url": "https://uiic.co.in/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": true,
+    "formerly": ""
+  },
+  {
+    "name": "Universal Sompo General Insurance",
+    "url": "https://www.universalsompo.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "travel",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": ""
+  },
+  {
+    "name": "Zuno General Insurance",
+    "url": "https://www.hizuno.com/",
+    "types": [
+      "health",
+      "motor"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Edelweiss General"
+  },
+  {
+    "name": "Zurich Kotak General Insurance",
+    "url": "https://www.zurichkotak.com/",
+    "types": [
+      "health",
+      "motor",
+      "home",
+      "accident"
+    ],
+    "kind": "General insurance company",
+    "government": false,
+    "formerly": "Kotak Mahindra General"
+  }
+]

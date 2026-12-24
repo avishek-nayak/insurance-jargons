@@ -1,43 +1,92 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-
+import Icon from '../components/Icon.astro';
+import Illustration from '../components/Illustration.astro';
+import TypeDetail from '../components/TypeDetail.astro';
+import TypeActions from '../components/TypeActions.astro';
 const types = (await getCollection('types')).sort((a, b) => a.data.order - b.data.order);
 ---
-
-<Base title="The Policy Dictionary — Insurance words, defined">
-  <section class="hero shell">
-    <div class="hero__deco" aria-hidden="true">
-      <span class="hero__deco-shape hero__deco-shape--a"></span>
-      <span class="hero__deco-shape hero__deco-shape--b"></span>
-      <span class="hero__deco-shape hero__deco-shape--c"></span>
+<Base title="The Policy Dictionary: insurance in simple words">
+  <section class="hero">
+    <h1>Insurance, in simple words</h1>
+    <p class="lead">Know what a policy covers before you buy it, and what to do when you need it.</p>
+    <div class="actions">
+      <a class="btn" href="/check-policy/"><Icon name="check" />Check my policy</a>
+      <a class="btn btn--sos" href="/emergency/"><Icon name="emergency" />I need help now</a>
     </div>
-    <h1 class="hero__title">Most people sign a document they <em>cannot read.</em></h1>
-    <p class="hero__lede">
-      Placeholder lede copy. This site does one thing: it defines the words printed inside Indian
-      insurance policies, in language an ordinary buyer can follow. Editors replace this text in the CMS.
-    </p>
   </section>
 
-  <section class="picker shell">
-    <div class="section__head">
-      <h2 class="section__title">Pick the kind of policy you are holding</h2>
-    </div>
-
-    <div class="picker__grid">
-      {
-        types.map((t) => (
-          <a class="card" href={`${import.meta.env.BASE_URL}type/${t.data.slug}/`}>
-            <span class="card__index">{String(t.data.order).padStart(2, '0')}</span>
-            <span class="card__title">{t.data.title}</span>
-            <p class="card__tagline">{t.data.tagline}</p>
-            <span class="card__foot">
-              <span>{t.data.termCountLabel ?? `${t.data.jargon.length} terms`}</span>
-              <span aria-hidden="true">→</span>
-            </span>
+  <section aria-labelledby="types-h">
+    <h2 id="types-h">Which insurance do you want to understand?</h2>
+    <ul class="cards" role="list">
+      {types.map((t) => (
+        <li>
+          <a class="card" href={`/insurance/${t.id}/`} data-open={t.id}>
+            <Illustration name={t.id} />
+            <span class="card__text"><strong>{t.data.title}</strong><span>{t.data.tagline}</span></span>
           </a>
-        ))
-      }
-    </div>
+        </li>
+      ))}
+    </ul>
   </section>
+
+  <section class="band" aria-labelledby="check-h">
+    <div>
+      <h2 id="check-h">Already have a policy?</h2>
+      <p>Add your policy file. We point out the words that can cause trouble later, and tell you what to ask. Your file stays on your phone or computer.</p>
+    </div>
+    <a class="btn btn--light" href="/check-policy/"><Icon name="check" />Check my policy</a>
+  </section>
+
+  {types.map((t) => (
+    <dialog class="panel" id={`panel-${t.id}`} aria-labelledby={`panel-${t.id}-h`}>
+      <div class="panel__head">
+        <h2 id={`panel-${t.id}-h`} tabindex="-1">{t.data.title}</h2>
+        <button class="close" type="button" data-close><Icon name="close" />Close</button>
+      </div>
+      <div class="panel__body" tabindex="0" role="region" aria-labelledby={`panel-${t.id}-h`}><TypeDetail entry={t} /></div>
+      <div class="panel__foot"><TypeActions entry={t} /></div>
+    </dialog>
+  ))}
 </Base>
+
+<script>
+  // Cards are normal links. With JavaScript they open the side panel instead.
+  const panelFor = (id: string) => document.getElementById(`panel-${id}`) as HTMLDialogElement | null;
+  let opener: HTMLElement | null = null;
+
+  const show = (id: string) => {
+    const d = panelFor(id);
+    if (!d || d.open) return;
+    d.showModal();
+    document.documentElement.classList.add('locked');
+    d.querySelector('.panel__body')!.scrollTop = 0;
+    d.querySelector<HTMLElement>('h2')!.focus();
+  };
+  const hideAll = () => document.querySelectorAll<HTMLDialogElement>('dialog[open]').forEach((d) => d.close());
+
+  document.querySelectorAll<HTMLAnchorElement>('[data-open]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      opener = a;
+      // The phone's Back button should close the panel, not leave the website.
+      history.pushState({ panel: a.dataset.open }, '');
+      show(a.dataset.open!);
+    }));
+
+  document.querySelectorAll<HTMLDialogElement>('dialog.panel').forEach((d) => {
+    d.querySelector('[data-close]')!.addEventListener('click', () => d.close());
+    d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+    d.addEventListener('close', () => {
+      document.documentElement.classList.remove('locked');
+      if (history.state?.panel) history.back();
+      (opener ?? document.querySelector<HTMLElement>(`[data-open="${d.id.slice(6)}"]`))?.focus();
+    });
+  });
+
+  const fromHistory = () => (history.state?.panel ? show(history.state.panel) : hideAll());
+  addEventListener('popstate', fromHistory);
+  if (history.state?.panel) fromHistory();
+</script>

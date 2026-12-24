@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+interface Props { entry: CollectionEntry<'types'> }
+const { data: t } = Astro.props.entry;
+---
+<p class="lead">{t.what}</p>
+<p class="example"><strong>Example:</strong> {t.example}</p>
+
+<div class="pair">
+  <section>
+    <h3>Usually covered</h3>
+    <ul class="marks marks--yes" role="list">{t.covers.map((c) => <li><Icon name="tick" /><span>{c}</span></li>)}</ul>
+  </section>
+  <section>
+    <h3>Usually not covered</h3>
+    <ul class="marks marks--no" role="list">{t.notCovered.map((c) => <li><Icon name="cross" /><span>{c}</span></li>)}</ul>
+  </section>
+</div>
+
+<h3>Questions to ask before you buy</h3>
+<ol class="questions" role="list">
+  {t.questions.map((q) => <li><strong>{q.question}</strong><span>{q.why}</span></li>)}
+</ol>
+
+<p class="tip"><strong>Remember:</strong> {t.tip}</p>
+
+<h3>Words you will hear</h3>
+<dl class="words">{t.words.map((w) => <div><dt>{w.term}</dt><dd>{w.meaning}</dd></div>)}</dl>

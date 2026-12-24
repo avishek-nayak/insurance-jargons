@@ -1,0 +1,58 @@
+{
+  "title": "Fire, flood or theft at home",
+  "order": 5,
+  "line": "For damage to your house or the things inside",
+  "icon": "house",
+  "calls": [
+    {
+      "label": "Any emergency",
+      "number": "112",
+      "use": "Police, fire and ambulance"
+    },
+    {
+      "label": "Fire",
+      "number": "101",
+      "use": "Fire brigade"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Right now",
+      "steps": [
+        "Get everyone out safely. Things can be replaced.",
+        "Turn off the gas and main electricity switch, only if it is safe.",
+        "For theft, call the police. Do not touch anything."
+      ]
+    },
+    {
+      "title": "Before you clean",
+      "steps": [
+        "Take photos and a video of all the damage.",
+        "Make a list of what is damaged or missing, with the price if you know it."
+      ]
+    },
+    {
+      "title": "The same day",
+      "steps": [
+        "Call your insurance company. Write down the claim number.",
+        "Stop more damage, for example by covering a broken window.",
+        "Keep damaged things until the surveyor has seen them."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Insurance policy",
+        "Photos and your list",
+        "Old bills or photos of the items",
+        "FIR for theft",
+        "Fire brigade report for fire"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not go back inside until it is safe.",
+    "Do not throw damaged things away before the surveyor comes."
+  ],
+  "note": ""
+}

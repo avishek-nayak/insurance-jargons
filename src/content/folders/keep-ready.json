@@ -1,0 +1,46 @@
+{
+  "title": "Keep these ready today",
+  "order": 0,
+  "line": "Do this now, so your family is not worried later",
+  "icon": "ready",
+  "calls": [],
+  "groups": [
+    {
+      "title": "Save on your phone",
+      "steps": [
+        "The claim helpline number of each insurance company",
+        "A photo of every policy's first page",
+        "A photo of your health card, front and back"
+      ]
+    },
+    {
+      "title": "Keep in one file at home",
+      "steps": [
+        "All original policies",
+        "Latest premium receipts",
+        "Copies of Aadhaar and PAN",
+        "Vehicle RC and driving licence copies"
+      ]
+    },
+    {
+      "title": "Tell your family",
+      "steps": [
+        "Show two people where the file is kept.",
+        "Tell your nominee the policy names and amounts.",
+        "Share the health card with everyone who is covered."
+      ]
+    },
+    {
+      "title": "Check once a year",
+      "steps": [
+        "Is the nominee's name correct?",
+        "Are your phone number and address up to date?",
+        "Is the premium paid? Set a reminder one month before the date."
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not share your OTP, PIN or full card details with anyone, even if they say they are from the insurance company."
+  ],
+  "note": ""
+}

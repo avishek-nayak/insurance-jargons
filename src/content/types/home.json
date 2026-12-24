@@ -1,0 +1,65 @@
+{
+  "title": "Home insurance",
+  "order": 6,
+  "short": "Home",
+  "checkLabel": "home policy",
+  "tagline": "Covers your house and the things inside.",
+  "what": "This pays to repair or rebuild your home after a fire, flood, cyclone or earthquake. You can cover the building, the things inside, or both. If you live on rent, you can cover only your things.",
+  "example": "Flood water damages your walls and fridge. The building cover pays for the walls. The contents cover pays for the fridge.",
+  "covers": [
+    "Fire, lightning and gas cylinder blast",
+    "Flood, cyclone, storm and earthquake",
+    "Theft, if it is included in your policy"
+  ],
+  "notCovered": [
+    "Slow damage such as damp or old wiring",
+    "The price of the land",
+    "Cash, and often jewellery, unless added",
+    "A house left empty for a long time"
+  ],
+  "questions": [
+    {
+      "question": "Does this cover the building, my things, or both?",
+      "why": "Many people find out too late that only the building was covered."
+    },
+    {
+      "question": "Is theft included?",
+      "why": "It is often a separate cover."
+    },
+    {
+      "question": "Is the amount based on building cost or market price?",
+      "why": "It should be the cost to build again, without land price."
+    },
+    {
+      "question": "Is my gold jewellery covered?",
+      "why": "You may need to list it with a valuer's certificate."
+    },
+    {
+      "question": "What if my house is locked for two months?",
+      "why": "Some covers stop when the house is empty for long."
+    }
+  ],
+  "words": [
+    {
+      "term": "Contents",
+      "meaning": "Things inside your home, such as furniture and TV."
+    },
+    {
+      "term": "Reinstatement",
+      "meaning": "The cost to build or buy again as new."
+    },
+    {
+      "term": "Burglary",
+      "meaning": "Theft where someone breaks in. Simple theft may not count."
+    },
+    {
+      "term": "Under-insurance",
+      "meaning": "Your cover is less than the real value, so the claim may be cut."
+    },
+    {
+      "term": "Bharat Griha Raksha",
+      "meaning": "A standard home policy with the same basic wording at every company."
+    }
+  ],
+  "tip": "Take a video of every room today. It will help you prove what you owned."
+}

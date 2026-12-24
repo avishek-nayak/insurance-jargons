@@ -1,0 +1,56 @@
+{
+  "title": "Death in the family",
+  "order": 4,
+  "line": "Take your time. These steps can wait a few days",
+  "icon": "family",
+  "calls": [
+    {
+      "label": "IRDAI helpline",
+      "number": "155255",
+      "use": "If a company does not help"
+    }
+  ],
+  "groups": [
+    {
+      "title": "In the first few days",
+      "steps": [
+        "Be with your family. Ask one trusted person to help you with papers.",
+        "Ask the hospital or doctor for the medical certificate of cause of death.",
+        "Get the death certificate from the municipality or panchayat. Take 5 or more copies."
+      ]
+    },
+    {
+      "title": "Find every policy",
+      "steps": [
+        "Look in the cupboard, email, SMS and DigiLocker for policy papers.",
+        "Check the bank passbook for insurance payments.",
+        "Look for a yearly debit of ₹436 (PMJJBY) or ₹20 (PMSBY). Each can give up to ₹2 lakh.",
+        "Ask the employer about group insurance."
+      ]
+    },
+    {
+      "title": "Make the claim",
+      "steps": [
+        "Call the insurance company, or visit its nearest branch.",
+        "Fill in the death claim form. The nominee must sign it.",
+        "Ask for a receipt for every paper you give.",
+        "The company should decide in 15 days. If it needs to investigate, 45 days."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Death certificate",
+        "Original policy, if you have it",
+        "Nominee's photo ID and a cancelled cheque",
+        "Hospital papers",
+        "FIR and post-mortem report, if it was an accident"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not pay anyone who promises to “release” the insurance money.",
+    "Do not give your only original paper without a receipt."
+  ],
+  "note": "No nominee, or the nominee has also passed away? The legal heirs can still claim. Ask the company which papers it needs."
+}

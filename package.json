@@ -1,13 +1,16 @@
 {
-  "name": "insurance-dictionary",
+  "name": "policy-dictionary",
   "type": "module",
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
   },
   "dependencies": {
-    "astro": "^4.16.0"
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "astro": "^4.16.0",
+    "pdfjs-dist": "^4.10.38"
   }
 }

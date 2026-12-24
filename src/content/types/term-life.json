@@ -1,0 +1,72 @@
+{
+  "title": "Term life insurance",
+  "order": 2,
+  "short": "Term life",
+  "checkLabel": "life policy",
+  "tagline": "Gives money to your family if you pass away.",
+  "what": "You choose an amount and a number of years. If you pass away during those years, your family gets the full amount. If you live beyond them, a basic term plan pays nothing back. That is why it costs less.",
+  "example": "Ravi, 32, takes a ₹1 crore plan up to age 60. If he passes away at 45, his nominee gets ₹1 crore.",
+  "covers": [
+    "Death due to illness",
+    "Death due to accident",
+    "Extra benefits (riders) if you pay for them"
+  ],
+  "notCovered": [
+    "Death by suicide in the first year. Usually only part of the premium is returned",
+    "Death linked to facts you hid in the form",
+    "Death after the policy has ended or stopped"
+  ],
+  "questions": [
+    {
+      "question": "Is this a pure term plan, or does it mix in savings?",
+      "why": "A pure term plan gives the biggest cover for the lowest price."
+    },
+    {
+      "question": "Till what age will I be covered?",
+      "why": "Your cover should last at least until your loans are paid and children are earning."
+    },
+    {
+      "question": "What happens if I miss a payment?",
+      "why": "You get a short extra time to pay. After that, the cover stops."
+    },
+    {
+      "question": "Have you written my smoking, drinking and health details correctly?",
+      "why": "Read the form yourself before you sign. Do not let anyone fill in wrong details."
+    },
+    {
+      "question": "What papers will my family need for a claim?",
+      "why": "Keep these papers in one place and tell your nominee."
+    },
+    {
+      "question": "Is my nominee's name spelt correctly?",
+      "why": "A wrong name can delay the money."
+    }
+  ],
+  "words": [
+    {
+      "term": "Sum assured",
+      "meaning": "The fixed amount your family will get."
+    },
+    {
+      "term": "Nominee",
+      "meaning": "The person who will receive the money."
+    },
+    {
+      "term": "Rider",
+      "meaning": "An extra benefit you can add for more money."
+    },
+    {
+      "term": "Grace period",
+      "meaning": "Extra days to pay after your due date."
+    },
+    {
+      "term": "Lapse",
+      "meaning": "The policy has stopped because the premium was not paid."
+    },
+    {
+      "term": "Claim settlement ratio",
+      "meaning": "Out of 100 claims, how many the company paid."
+    }
+  ],
+  "tip": "Tell your nominee today that the policy exists, and where the papers are kept."
+}

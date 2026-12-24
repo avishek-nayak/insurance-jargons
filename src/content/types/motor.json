@@ -1,0 +1,73 @@
+{
+  "title": "Car and bike insurance",
+  "order": 4,
+  "short": "Car and bike",
+  "checkLabel": "motor policy",
+  "tagline": "Protects your vehicle, and others on the road.",
+  "what": "Every vehicle on the road in India must have third-party insurance by law. It pays for harm you cause to other people. You can add own-damage cover, which pays for repair or theft of your own vehicle.",
+  "example": "Your car hits a scooter. Third-party cover pays the scooter owner. Your own car's repair is paid only if you have own-damage cover.",
+  "covers": [
+    "Injury or damage you cause to other people",
+    "Accident, theft, fire or flood damage to your vehicle, if you have own-damage cover",
+    "Personal accident cover for the owner who drives"
+  ],
+  "notCovered": [
+    "Driving without a valid licence",
+    "Driving after drinking alcohol",
+    "Normal wear and tear",
+    "Private vehicle used as a taxi or for goods"
+  ],
+  "questions": [
+    {
+      "question": "Is this only third-party, or does it cover my vehicle too?",
+      "why": "Third-party alone will not pay for your own repair or theft."
+    },
+    {
+      "question": "What is the IDV of my vehicle?",
+      "why": "This is the most you will get if it is stolen or fully damaged. A very low IDV makes the policy look cheap."
+    },
+    {
+      "question": "Will I get the full cost of new parts?",
+      "why": "Normally some money is cut for old parts. A “zero depreciation” add-on reduces this cut."
+    },
+    {
+      "question": "Is engine damage from flood water covered?",
+      "why": "Usually this needs a separate add-on."
+    },
+    {
+      "question": "How much must I pay in every claim?",
+      "why": "This is called the deductible."
+    },
+    {
+      "question": "Is my no claim bonus added?",
+      "why": "You get a discount for years without a claim. It belongs to you, not to the vehicle."
+    }
+  ],
+  "words": [
+    {
+      "term": "Third party",
+      "meaning": "Any other person who is harmed by your vehicle."
+    },
+    {
+      "term": "Own damage",
+      "meaning": "Cover for your own vehicle."
+    },
+    {
+      "term": "IDV",
+      "meaning": "Insured Declared Value. The current value of your vehicle."
+    },
+    {
+      "term": "Depreciation",
+      "meaning": "The fall in value as parts get old."
+    },
+    {
+      "term": "No claim bonus",
+      "meaning": "A discount for not making a claim."
+    },
+    {
+      "term": "Surveyor",
+      "meaning": "The person who checks the damage."
+    }
+  ],
+  "tip": "New rule: car and bike policies issued from 15 December 2026 show four separate parts, so you can see the price of each one."
+}

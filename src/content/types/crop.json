@@ -1,0 +1,65 @@
+{
+  "title": "Crop insurance",
+  "order": 8,
+  "short": "Crop",
+  "checkLabel": "crop policy",
+  "tagline": "Protects farmers when crops are lost.",
+  "what": "This pays farmers when crops are lost because of drought, flood, hail, pests or disease. Most farmers get it through the government's PM Fasal Bima Yojana (PMFBY). The government pays a large part of the premium.",
+  "example": "Hail damages your wheat. You report it within 72 hours. The loss is checked, and the money comes to your bank account.",
+  "covers": [
+    "Drought, flood, storm, pests and disease",
+    "Local loss such as hail or landslide",
+    "Some loss after harvest, while the crop dries in the field"
+  ],
+  "notCovered": [
+    "Crops that are not notified in your area",
+    "Loss reported too late",
+    "Damage done on purpose",
+    "Loss that could have been prevented"
+  ],
+  "questions": [
+    {
+      "question": "Is my crop notified in my village this season?",
+      "why": "Only crops on the government list for your area are covered."
+    },
+    {
+      "question": "What is the last date to apply?",
+      "why": "The date is different for kharif and rabi, and for each state."
+    },
+    {
+      "question": "Is the crop name on my receipt correct?",
+      "why": "If the name is wrong, the claim can be rejected."
+    },
+    {
+      "question": "Is the loss checked on my field or for the whole area?",
+      "why": "Many claims depend on the average yield of your area."
+    },
+    {
+      "question": "Is my bank account linked with Aadhaar?",
+      "why": "The money goes straight to your account."
+    }
+  ],
+  "words": [
+    {
+      "term": "Notified crop",
+      "meaning": "A crop the government has listed for your area."
+    },
+    {
+      "term": "Threshold yield",
+      "meaning": "The normal yield. If your area gets less, a claim may be paid."
+    },
+    {
+      "term": "Localised loss",
+      "meaning": "Damage to your own field, such as hail."
+    },
+    {
+      "term": "Loanee farmer",
+      "meaning": "A farmer who has taken a crop loan."
+    },
+    {
+      "term": "Sum insured",
+      "meaning": "The most you can get for each hectare."
+    }
+  ],
+  "tip": "For crop loss, call the Krishi Rakshak helpline on 14447 within 72 hours."
+}

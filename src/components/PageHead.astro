@@ -1,0 +1,10 @@
+---
+import Icon from './Icon.astro';
+interface Props { title: string; line: string; back?: { href: string; label: string } }
+const { title, line, back = { href: '/', label: 'Back to Home' } } = Astro.props;
+---
+<div class="pagehead">
+  <a class="back" href={back.href}><Icon name="back" />{back.label}</a>
+  <h1>{title}</h1>
+  <p class="lead">{line}</p>
+</div>

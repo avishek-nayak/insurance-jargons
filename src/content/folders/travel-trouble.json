@@ -1,0 +1,45 @@
+{
+  "title": "Trouble while travelling",
+  "order": 6,
+  "line": "For illness, lost bags or a lost passport",
+  "icon": "plane",
+  "calls": [],
+  "groups": [
+    {
+      "title": "If you are ill or hurt",
+      "steps": [
+        "Call the local emergency number of that country.",
+        "Call the 24-hour helpline printed on your travel policy.",
+        "Ask the helpline which hospital to use before you pay."
+      ]
+    },
+    {
+      "title": "If your bag is lost",
+      "steps": [
+        "Go to the airline desk before you leave the airport.",
+        "Ask for a Property Irregularity Report (PIR). Keep it safe."
+      ]
+    },
+    {
+      "title": "If your passport is lost",
+      "steps": [
+        "File a report with the local police.",
+        "Contact the nearest Indian Embassy or Consulate."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Travel policy",
+        "Tickets and boarding passes",
+        "Police or airline report",
+        "Hospital papers and all bills"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not throw away any bill, even a small one.",
+    "Do not wait until you reach home to inform the company."
+  ],
+  "note": ""
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Road accident",
+  "order": 2,
+  "line": "For a car, bike or any other vehicle",
+  "icon": "accident",
+  "calls": [
+    {
+      "label": "Any emergency",
+      "number": "112",
+      "use": "Police, fire and ambulance"
+    },
+    {
+      "label": "Ambulance",
+      "number": "108",
+      "use": "Free in most states"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Right now",
+      "steps": [
+        "Move to a safe place and switch on the hazard lights.",
+        "Call 112 if anyone is hurt. Ask for the nearest hospital that treats accident victims.",
+        "Tell the hospital you need the PM RAHAT scheme. It gives cashless treatment up to ₹1.5 lakh for 7 days from the accident."
+      ]
+    },
+    {
+      "title": "Before you leave the place",
+      "steps": [
+        "Take photos of the vehicles, number plates, road and damage.",
+        "Write down the other driver's name, phone and vehicle number.",
+        "Take the phone number of one person who saw it.",
+        "Tell the police if anyone is hurt or if another person's property is damaged."
+      ]
+    },
+    {
+      "title": "The same day",
+      "steps": [
+        "Call your insurance company. Write down the claim number.",
+        "Ask where to take the vehicle. A cashless garage is easier.",
+        "Wait for the surveyor to see the damage before repair starts."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Registration certificate (RC)",
+        "Driving licence of the person who was driving",
+        "Insurance policy",
+        "FIR copy, if there is one",
+        "Repair estimate and final bill"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not repair the vehicle before the company allows it.",
+    "Do not try to start a car that has been in flood water.",
+    "Do not sign any paper that says it was your fault without advice."
+  ],
+  "note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Crop loss",
+  "order": 7,
+  "line": "You have 72 hours to report it",
+  "icon": "crop",
+  "calls": [
+    {
+      "label": "Krishi Rakshak helpline",
+      "number": "14447",
+      "use": "Report crop loss"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Within 72 hours",
+      "steps": [
+        "Call 14447, or use the Crop Insurance app.",
+        "You can also tell your bank branch or the agriculture office.",
+        "Write down the docket number you are given."
+      ]
+    },
+    {
+      "title": "In the field",
+      "steps": [
+        "Take photos of the damaged crop.",
+        "Leave the damage as it is until the officer has seen it."
+      ]
+    },
+    {
+      "title": "Papers to collect",
+      "steps": [
+        "Insurance receipt or application number",
+        "Aadhaar card",
+        "Land record or sowing certificate",
+        "Bank passbook"
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not wait for someone else in the village to report it for you.",
+    "Do not clear the field before the check."
+  ],
+  "note": ""
+}

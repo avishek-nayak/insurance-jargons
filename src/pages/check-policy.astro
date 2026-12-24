@@ -1,0 +1,227 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+const types = (await getCollection('types')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Check my policy | The Policy Dictionary" description="Add your insurance policy and see the words that can cause trouble later. Your file never leaves your device.">
+  <PageHead title="Check my policy" line="Add your policy. We point out words that can cause trouble later, and tell you what to ask." />
+  <p class="tip"><strong>Your policy is private.</strong> It is read on your own phone or computer. It is not sent to us or to anyone else.</p>
+  <noscript><p class="error">This page needs JavaScript. Please turn it on in your browser settings, or open the site in Chrome.</p></noscript>
+
+  <form class="checker js-only" novalidate>
+    <div class="field">
+      <label for="type"><span class="num" aria-hidden="true">1</span>What type of policy is it?</label>
+      <select id="type"><option value="">I am not sure</option>{types.map((t) => <option value={t.id}>{t.data.title}</option>)}</select>
+    </div>
+
+    <div class="field">
+      <label for="file"><span class="num" aria-hidden="true">2</span>Choose your policy file</label>
+      <p id="file-hint">Use the PDF that came by email or WhatsApp. A photo will not work.</p>
+      <div class="drop"><input id="file" type="file" accept=".pdf,.txt,application/pdf,text/plain" aria-describedby="file-hint file-err" /></div>
+    </div>
+
+    <div class="field" data-pass hidden>
+      <label for="pass">This file has a password</label>
+      <p id="pass-hint">The email from the company tells you the password. It is often your date of birth or PAN.</p>
+      <input id="pass" type="password" autocomplete="off" aria-describedby="pass-hint file-err" />
+      <label class="step"><input type="checkbox" data-showpass /><span>Show password</span></label>
+    </div>
+
+    <details class="paste">
+      <summary>No PDF? Copy and paste the words here</summary>
+      <div class="field"><label for="text">Words from your policy</label><textarea id="text" rows="7" aria-describedby="file-err"></textarea></div>
+    </details>
+
+    <p class="error" id="file-err" role="alert" hidden></p>
+    <div class="actions">
+      <button class="btn" type="submit" data-go><Icon name="check" />Check my policy</button>
+      <button class="btn btn--line" type="button" data-sample>Try with a sample</button>
+    </div>
+    <p role="status" class="busy" data-busy></p>
+  </form>
+
+  <section data-results hidden>
+    <h2 tabindex="-1" data-title></h2>
+    <p data-summary></p>
+    <div data-groups></div>
+    <p class="tip"><strong>This is a word check, not legal advice.</strong> It can miss things. If a word is on this list, it does not mean the policy is bad. Always read the full policy, and ask the company in writing.</p>
+    <div class="actions">
+      <button class="btn" type="button" data-print><Icon name="print" />Print these questions</button>
+      <button class="btn btn--line" type="button" data-again>Check another policy</button>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { rules } from '../lib/rules';
+  import { scan, readable, type Finding, type Page } from '../lib/scan';
+  import { sample, sampleType } from '../lib/sample';
+
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const form = $<HTMLFormElement>('.checker');
+  const type = $<HTMLSelectElement>('#type');
+  const file = $<HTMLInputElement>('#file');
+  const text = $<HTMLTextAreaElement>('#text');
+  const pass = $<HTMLInputElement>('#pass');
+  const passBox = $('[data-pass]');
+  const err = $('#file-err');
+  const busy = $('[data-busy]');
+  const go = $<HTMLButtonElement>('[data-go]');
+  const results = $('[data-results]');
+
+  const want = new URLSearchParams(location.search).get('type');
+  if (want && [...type.options].some((o) => o.value === want)) type.value = want;
+
+  /** A problem we can explain to the person in plain words. */
+  class Told extends Error { constructor(message: string, public field: HTMLElement) { super(message); } }
+
+  const fail = (message: string, field: HTMLElement) => {
+    err.textContent = message;
+    err.hidden = false;
+    field.setAttribute('aria-invalid', 'true');
+    field.focus();
+  };
+  const clearError = () => {
+    err.hidden = true;
+    err.textContent = '';
+    [file, text, pass].forEach((f) => f.removeAttribute('aria-invalid'));
+  };
+
+  async function readPdf(f: File): Promise<Page[]> {
+    const [pdfjs, worker] = await Promise.all([
+      import('pdfjs-dist/legacy/build/pdf.min.mjs'),
+      import('pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'),
+    ]);
+    pdfjs.GlobalWorkerOptions.workerSrc = worker.default;
+    const task = pdfjs.getDocument({ data: await f.arrayBuffer(), password: pass.value || undefined, isEvalSupported: false });
+    try {
+      const doc = await task.promise;
+      const pages: Page[] = [];
+      for (let n = 1; n <= doc.numPages; n++) {
+        busy.textContent = n % 10 === 1 ? `Reading page ${n} of ${doc.numPages}. Please wait.` : busy.textContent;
+        const content = await (await doc.getPage(n)).getTextContent();
+        pages.push({ number: n, text: content.items.map((i: any) => (i.str ?? '') + (i.hasEOL ? '\n' : '')).join('') });
+      }
+      return pages;
+    } catch (e: any) {
+      if (e?.name === 'PasswordException') {
+        const tried = !!pass.value && !passBox.hidden;
+        passBox.hidden = false;
+        throw new Told(tried ? 'That password did not work. Please check it and try again.' : 'This file has a password. Please type it and press “Check my policy” again.', pass);
+      }
+      throw new Told('We could not open this file. It may be damaged. Please download it again from the company’s email or website.', file);
+    } finally {
+      task.destroy();
+    }
+  }
+
+  async function getPages(): Promise<{ pages: Page[]; pdf: boolean }> {
+    const f = file.files?.[0];
+    if (!f) {
+      if (text.value.trim()) return { pages: [{ number: 1, text: text.value }], pdf: false };
+      throw new Told('Please choose your policy file first.', file);
+    }
+    if (f.size > 30 * 1024 * 1024) throw new Told('This file is too big. Please use a file smaller than 30 MB.', file);
+    if (/\.txt$/i.test(f.name) || f.type === 'text/plain') return { pages: [{ number: 1, text: await f.text() }], pdf: false };
+    if (/\.pdf$/i.test(f.name) || f.type === 'application/pdf') return { pages: await readPdf(f), pdf: true };
+    throw new Told('This is not a PDF file. Please choose the PDF that the company sent you.', file);
+  }
+
+  const el = (tag: string, cls = '', words = '') => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (words) n.textContent = words; // never innerHTML: these words come from the person's file
+    return n;
+  };
+
+  const GROUPS = {
+    ask: ['Ask the company about these', 'These can reduce your claim money or stop your claim.'],
+    know: ['Good to know', 'These are common rules. Just remember them.'],
+    clear: ['Looks fine, but please confirm', 'Your policy seems to say these limits do not apply to you.'],
+  } as const;
+
+  function render(found: Finding[], pdf: boolean) {
+    const n = (s: Finding['status']) => found.filter((f) => f.status === s).length;
+    const asks = n('ask');
+    $('[data-title]').textContent =
+      asks ? `${asks} ${asks === 1 ? 'thing' : 'things'} to ask the company` : found.length ? 'Nothing big to ask about' : 'We did not find any of our words';
+    $('[data-summary]').textContent = found.length
+      ? 'We show the line from your policy, what it means, and what to ask.'
+      : 'This does not mean the policy is safe. Check that you chose the full policy, not only the receipt or the first page.';
+    const box = $('[data-groups]');
+    box.replaceChildren();
+    (Object.keys(GROUPS) as (keyof typeof GROUPS)[]).forEach((s) => {
+      const list = found.filter((f) => f.status === s);
+      if (!list.length) return;
+      box.append(el('h3', '', `${GROUPS[s][0]} (${list.length})`), el('p', '', GROUPS[s][1]));
+      const ul = el('ul', `flags flags--${s}`);
+      ul.setAttribute('role', 'list');
+      for (const f of list) {
+        const li = el('li');
+        const quote = el('blockquote');
+        quote.append(f.before, el('mark', '', f.match), f.after);
+        const where = [pdf ? `Page ${f.page}` : '', f.count > 1 ? `found ${f.count} times` : ''].filter(Boolean).join(', ');
+        li.append(el('h4', '', f.rule.title), el('p', '', f.rule.meaning), quote);
+        if (where) li.append(el('p', 'where', where));
+        const ask = el('p', 'ask');
+        ask.append(el('strong', '', s === 'clear' ? 'Confirm: ' : 'Ask: '), f.rule.ask);
+        li.append(ask);
+        ul.append(li);
+      }
+      box.append(ul);
+    });
+    results.hidden = false;
+    $('[data-title]').focus({ preventScroll: true });
+    results.scrollIntoView({ block: 'start' });
+  }
+
+  function check(pages: Page[], pdf: boolean) {
+    if (!readable(pages)) {
+      throw new Told(
+        pdf ? 'We could not find words in this file. It may be a photo or scan, or not in English. Ask the company to email you the “soft copy” of the policy.'
+            : 'This is too short to check. Please add more words from your policy.',
+        pdf ? file : text);
+    }
+    render(scan(pages, rules, type.value), pdf);
+  }
+
+  async function run(work: () => Promise<void> | void) {
+    if (go.getAttribute('aria-disabled') === 'true') return;
+    clearError();
+    results.hidden = true;
+    go.setAttribute('aria-disabled', 'true');
+    busy.textContent = 'Reading your policy. Please wait.';
+    try { await work(); }
+    catch (e) {
+      if (e instanceof Told) fail(e.message, e.field);
+      else { console.error(e); fail('Something went wrong. Please check your internet and try again.', file); }
+    } finally {
+      busy.textContent = '';
+      go.removeAttribute('aria-disabled');
+    }
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    run(async () => { const { pages, pdf } = await getPages(); check(pages, pdf); });
+  });
+  file.addEventListener('change', () => { clearError(); pass.value = ''; passBox.hidden = true; });
+  $<HTMLInputElement>('[data-showpass]').addEventListener('change', (e) => {
+    pass.type = (e.target as HTMLInputElement).checked ? 'text' : 'password';
+  });
+  $('[data-sample]').addEventListener('click', () => run(() => {
+    type.value = sampleType;
+    check([{ number: 1, text: sample }], false);
+    $('[data-title]').textContent = 'Sample: ' + $('[data-title]').textContent;
+  }));
+  $('[data-print]').addEventListener('click', () => print());
+  $('[data-again]').addEventListener('click', () => {
+    form.reset();
+    passBox.hidden = true;
+    results.hidden = true;
+    clearError();
+    type.focus();
+  });
+</script>

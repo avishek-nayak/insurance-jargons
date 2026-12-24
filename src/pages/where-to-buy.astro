@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import companies from '../data/companies.json';
+import official from '../data/official.json';
+const types = (await getCollection('types')).sort((a, b) => a.data.order - b.data.order);
+const short = Object.fromEntries(types.map((t) => [t.id, t.data.short]));
+const order = types.map((t) => t.id);
+---
+<Base title="Where to buy insurance in India | The Policy Dictionary" description="Insurance companies registered with IRDAI, what they sell, and links to their official websites.">
+  <PageHead title="Where to buy a policy" line="These companies are registered with IRDAI, the government regulator. Every link opens the company's own website." />
+
+  <fieldset class="chips js-only">
+    <legend>What do you want to buy?</legend>
+    <label><input type="radio" name="t" value="" checked /><span>All</span></label>
+    {types.map((t) => <label><input type="radio" name="t" value={t.id} /><span>{t.data.short}</span></label>)}
+  </fieldset>
+  <p class="count" role="status" data-count>{companies.length} companies, in A to Z order</p>
+  <p class="tip" data-crop hidden>For crop insurance, most farmers apply through their bank, a Common Service Centre (CSC) or the government website <a href="https://pmfby.gov.in/" target="_blank" rel="noopener">pmfby.gov.in (opens in a new tab)</a>.</p>
+
+  <h2 class="vh">Companies</h2>
+  <ul class="companies" role="list">
+    {companies.map((c) => (
+      <li data-types={c.types.join(' ')}>
+        <div>
+          <h3>{c.name}</h3>
+          <p>{c.government && <strong>Government company. </strong>}{c.formerly && <span>Earlier called {c.formerly}. </span>}<span>Sells: {order.filter((o) => c.types.includes(o)).map((o) => short[o]).join(', ')}</span></p>
+        </div>
+        <a class="btn btn--line" href={c.url} target="_blank" rel="noopener">Official website<span class="vh"> of {c.name} (opens in a new tab)</span><Icon name="out" /></a>
+      </li>
+    ))}
+  </ul>
+
+  <section class="avoid" aria-labelledby="safe-h">
+    <h2 id="safe-h">Before you pay</h2>
+    <ul class="marks marks--yes" role="list">
+      <li><Icon name="tick" /><span>Pay only on the company's website or at its branch. Ask for a receipt.</span></li>
+      <li><Icon name="tick" /><span>Pay to the company, never to a person's own bank account or UPI.</span></li>
+      <li><Icon name="tick" /><span>Read the filled form before you sign it.</span></li>
+      <li><Icon name="tick" /><span>You can return a new policy within 30 days if you do not like it.</span></li>
+    </ul>
+  </section>
+  <p class="small">We do not rank or recommend any company, and no company pays us. Names are from the IRDAI list dated 21 December 2026. We have left out ECGC, which serves only exporters, Sahara India Life, which is not allowed to sell new policies, and ProTec General, which has no website on the list yet. Companies change what they sell, so please confirm on their website. Checked on {official.checkedOn}. <a href="https://irdai.gov.in/list-of-life-insurers1">See the full IRDAI list</a>.</p>
+</Base>
+
+<script>
+  const radios = [...document.querySelectorAll<HTMLInputElement>('input[name="t"]')];
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-types]')];
+  const apply = (v: string) => {
+    let n = 0;
+    rows.forEach((r) => { r.hidden = !!v && !r.dataset.types!.split(' ').includes(v); if (!r.hidden) n++; });
+    document.querySelector('[data-count]')!.textContent = `${n} companies, in A to Z order`;
+    document.querySelector<HTMLElement>('[data-crop]')!.hidden = v !== 'crop';
+  };
+  radios.forEach((r) => r.addEventListener('change', () => {
+    apply(r.value);
+    history.replaceState(null, '', r.value ? `?type=${r.value}` : location.pathname);
+  }));
+  const want = radios.find((r) => r.value === new URLSearchParams(location.search).get('type'));
+  if (want) want.checked = true;
+  apply(radios.find((r) => r.checked)!.value);
+</script>
